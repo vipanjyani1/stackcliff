@@ -1,0 +1,52 @@
+name: Weekly Automated Pricing Audit
+
+on:
+  schedule:
+    # Runs every Monday at 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  audit-and-rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run automated pricing audit
+        env:
+          # Optional: add GEMINI_API_KEY in GitHub repo Secrets for AI-generated changelog & social drafts
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run audit:pricing
+
+      - name: Validate data integrity
+        run: npm run validate:data
+
+      - name: Verify static production build
+        run: npm run build
+
+      - name: Create Pull Request with updates
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(audit): weekly automated cloud pricing verification"
+          title: "Weekly Pricing Audit Report"
+          body: |
+            Automated weekly pricing audit run by StackCliff.
+            - Updated `lastVerified` timestamps for verified providers
+            - Check `scripts/audit-report.json` for any flagged pricing changes or AI-drafted changelog updates.
+            - Merging this PR triggers automatic zero-downtime deployment on Cloudflare Pages / Vercel.
+          branch: automated/weekly-pricing-audit
+          delete-branch: true

@@ -1,0 +1,1987 @@
+[
+  {
+    "slug": "cloudflare-pages",
+    "name": "Cloudflare Pages",
+    "tagline": "Edge static & full-stack hosting with unlimited free bandwidth",
+    "category": "hosting",
+    "website": "https://pages.cloudflare.com",
+    "pricingUrl": "https://developers.cloudflare.com/pages/platform/limits/",
+    "affiliateKey": "cloudflare",
+    "hasFreeTier": true,
+    "freeTierScore": 9.8,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "Unlimited sites, unlimited static bandwidth, 500 builds/mo, 100k Workers req/day",
+    "freeLimitsDetails": [
+      "Unlimited static requests & bandwidth on the Free plan",
+      "Commercial production sites explicitly allowed on Free",
+      "500 automated builds per month (1 concurrent build)",
+      "100,000 Workers/Functions invocations per day"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "10ms CPU time cap on Free Functions",
+        "detail": "Dynamic SSR/API routes on Cloudflare Workers Free cap at 10ms CPU time per invocation; heavy Node.js workloads need the $5/mo Workers Paid plan."
+      },
+      {
+        "severity": "low",
+        "title": "25 MiB max single asset size",
+        "detail": "Individual static files cannot exceed 25 MiB; large media files should be stored in Cloudflare R2."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Workers Paid / Pages Pro",
+      "summary": "$5/mo unlocks 10M Worker requests & higher CPU limits; $20/mo adds 5,000 builds/mo."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 5,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 10000,
+      "paidIncludedUnits": 50000,
+      "overageUsdPerUnit": 0,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Static SEO sites", "Commercial micro-SaaS frontends", "High-traffic content tools"],
+    "pros": ["$0 bandwidth overage risk", "Commercial use allowed on Free", "Global edge CDN included"],
+    "cons": ["Non-Node runtime quirks for some libraries", "1 concurrent build on Free"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Unlimited", "500 builds", "25 MiB"]
+  },
+  {
+    "slug": "vercel",
+    "name": "Vercel",
+    "tagline": "Best-in-class Next.js DX with strict Hobby commercial limits",
+    "category": "hosting",
+    "website": "https://vercel.com",
+    "pricingUrl": "https://vercel.com/pricing",
+    "affiliateKey": "vercel",
+    "hasFreeTier": true,
+    "freeTierScore": 7.1,
+    "creditCardRequired": false,
+    "commercialUseAllowed": false,
+    "freeLimitsSummary": "100 GB Fast Data Transfer, 1M Edge requests, non-commercial personal use only",
+    "freeLimitsDetails": [
+      "100 GB Fast Data Transfer per month",
+      "1,000,000 Edge Requests & 1M Function invocations",
+      "Instant Git preview deployments & zero-config Next.js"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Commercial use strictly prohibited on Hobby",
+        "detail": "Monetized sites (ads, Stripe, SaaS, affiliate sites, client work) violate Hobby terms and must upgrade to Pro ($20/member/mo)."
+      },
+      {
+        "severity": "high",
+        "title": "Steep bandwidth & image optimization overages",
+        "detail": "Pro includes 1 TB Fast Data Transfer, then $0.15/GB ($150/TB)—viral traffic spikes can trigger sudden bills if spend management isn't configured."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 20,
+      "planName": "Pro",
+      "summary": "$20/seat/mo includes 1 TB data transfer, commercial license, and team previews."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 20,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 100,
+      "paidIncludedUnits": 1000,
+      "overageUsdPerUnit": 0.15,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["Next.js SaaS teams", "Funded startups prioritizing DX", "Personal portfolio demos"],
+    "pros": ["Unmatched Next.js integration", "Instant preview URLs", "Great analytics & firewall"],
+    "cons": ["No commercial apps on Free", "Per-seat $20/mo pricing adds up", "Expensive bandwidth overages"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Hobby", "$20", "100 GB", "non-commercial"]
+  },
+  {
+    "slug": "netlify",
+    "name": "Netlify",
+    "tagline": "Static & Jamstack pioneer with forms and edge functions",
+    "category": "hosting",
+    "website": "https://www.netlify.com",
+    "pricingUrl": "https://www.netlify.com/pricing/",
+    "affiliateKey": "netlify",
+    "hasFreeTier": true,
+    "freeTierScore": 7.6,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "100 GB bandwidth, 300 build minutes/mo, 125k serverless function requests",
+    "freeLimitsDetails": [
+      "100 GB monthly bandwidth included",
+      "300 build minutes per month",
+      "100 built-in form submissions per month"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Auto-billed bandwidth packs ($55 per 100 GB)",
+        "detail": "Exceeding 100 GB bandwidth on paid/credit-backed accounts triggers $55/100 GB overage packs—far higher than Cloudflare Pages."
+      },
+      {
+        "severity": "medium",
+        "title": "300 build minutes exhausts quickly on pSEO sites",
+        "detail": "Frequent automated rebuilds on static sites with hundreds of pages can burn 300 minutes/mo fast."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 19,
+      "planName": "Pro",
+      "summary": "$19/member/mo includes 1 TB bandwidth and 25,000 build minutes."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 19,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 100,
+      "paidIncludedUnits": 1000,
+      "overageUsdPerUnit": 0.55,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Marketing sites with forms", "Small commercial static apps", "Astro & Hugo sites"],
+    "pros": ["Commercial use allowed on Free", "Built-in form handling", "Simple drag-and-drop deploys"],
+    "cons": ["Very expensive bandwidth overages", "Build minute caps on Free"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["100 GB", "300", "$19"]
+  },
+  {
+    "slug": "render",
+    "name": "Render",
+    "tagline": "Modern Heroku alternative for static sites, Docker containers, and cron jobs",
+    "category": "hosting",
+    "website": "https://render.com",
+    "pricingUrl": "https://render.com/pricing",
+    "affiliateKey": "render",
+    "hasFreeTier": true,
+    "freeTierScore": 7.8,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "Free static sites (100 GB) + 750 free web service hours/mo (spins down on idle)",
+    "freeLimitsDetails": [
+      "Static sites free with 100 GB outbound bandwidth",
+      "750 free instance hours/mo for Node/Python/Docker web services",
+      "Native background workers and cron jobs supported on paid tiers"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Free web services spin down after 15 minutes idle",
+        "detail": "After 15 minutes without inbound HTTP requests, your backend container sleeps—causing 30 to 60 second cold-start delays on the next visitor."
+      },
+      {
+        "severity": "medium",
+        "title": "Free Postgres databases expire after 30 days",
+        "detail": "Render's free Postgres tier is wiped 30 days after creation unless upgraded to paid ($7/mo+)."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 7,
+      "planName": "Starter Service",
+      "summary": "$7/mo per always-on 512MB container (no spin-down) + 100 GB bandwidth."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 7,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 100,
+      "paidIncludedUnits": 200,
+      "overageUsdPerUnit": 0.1,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Python/Node APIs", "Always-on $7/mo Docker backends", "Simple Heroku migrations"],
+    "pros": ["Predictable $7/mo Starter containers", "Supports any Dockerfile", "Free static hosting"],
+    "cons": ["50-second cold starts on Free containers", "Free Postgres deleted after 30 days"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["750", "15 minutes", "$7"]
+  },
+  {
+    "slug": "railway",
+    "name": "Railway",
+    "tagline": "Usage-based container & database canvas with instant templates",
+    "category": "hosting",
+    "website": "https://railway.com",
+    "pricingUrl": "https://railway.com/pricing",
+    "affiliateKey": "railway",
+    "hasFreeTier": true,
+    "freeTierScore": 6.4,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "$5 one-time trial credit (30 days), then $1/mo limited Free allowance",
+    "freeLimitsDetails": [
+      "$5 trial credit for 30 days on signup",
+      "Pay-per-second CPU, RAM, and network egress after trial",
+      "One-click n8n, Postgres, Redis, and Docker deploys"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Not a true long-term free tier for 24/7 apps",
+        "detail": "Once the $5 trial expires, continuous services require upgrading to the $5/mo Hobby plan (which includes $5 of usage credit)."
+      },
+      {
+        "severity": "low",
+        "title": "Network egress billed at $0.10/GB",
+        "detail": "Heavy media or scraping traffic pays $0.10/GB outbound egress on top of compute."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Hobby",
+      "summary": "$5/mo minimum includes $5 usage credits; pay-as-you-go CPU & RAM beyond that."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 5,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 15,
+      "paidIncludedUnits": 50,
+      "overageUsdPerUnit": 0.1,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Self-hosting n8n & AI agents", "Full-stack monorepos", "Side projects under $10/mo"],
+    "pros": ["Incredible deploy DX", "One-click self-hosted templates", "True pay-per-use scaling"],
+    "cons": ["Free tier is effectively a 30-day trial", "Usage costs can surprise if memory leaks"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Trial", "Hobby", "$5"]
+  },
+  {
+    "slug": "cloudways",
+    "name": "Cloudways",
+    "tagline": "Managed cloud servers on DigitalOcean, Vultr, and AWS with predictable pricing",
+    "category": "hosting",
+    "website": "https://www.cloudways.com",
+    "pricingUrl": "https://www.cloudways.com/en/pricing.php",
+    "affiliateKey": "cloudways",
+    "hasFreeTier": false,
+    "freeTierScore": 3.5,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "No permanent free tier — 3-day free trial without credit card",
+    "freeLimitsDetails": [
+      "3-day free trial (no credit card required)",
+      "Unlimited applications hosted on a single managed cloud VPS",
+      "Automated backups, staging, and free SSL included"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "No free tier after 3-day trial",
+        "detail": "You must choose a paid server starting at $11–$14/mo to keep projects online past 72 hours."
+      },
+      {
+        "severity": "low",
+        "title": "No native email hosting included",
+        "detail": "Requires an add-on ($1/mailbox) or external SMTP like Brevo/Amazon SES."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 14,
+      "planName": "DO 1GB Managed",
+      "summary": "$14/mo for 1 GB RAM, 25 GB NVMe SSD, and 1 TB bandwidth with unlimited apps."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 14,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 0,
+      "paidIncludedUnits": 1000,
+      "overageUsdPerUnit": 0.01,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["Hosting 10+ niche sites on one server", "WordPress & PHP/Laravel apps", "Predictable 1 TB bandwidth"],
+    "pros": ["1 TB bandwidth for $14/mo beats serverless overages", "Host unlimited sites per server", "24/7 managed ops"],
+    "cons": ["No permanent free tier", "Higher entry cost than raw VPS"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["3-day", "$14", "1TB"]
+  },
+  {
+    "slug": "hostinger",
+    "name": "Hostinger",
+    "tagline": "Ultra-low-cost VPS and web hosting for indie portfolios and self-hosted tools",
+    "category": "hosting",
+    "website": "https://www.hostinger.com",
+    "pricingUrl": "https://www.hostinger.com/pricing",
+    "affiliateKey": "hostinger",
+    "hasFreeTier": false,
+    "freeTierScore": 4.0,
+    "creditCardRequired": true,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "No free tier — paid shared & KVM VPS plans start around $2.99–$4.99/mo",
+    "freeLimitsDetails": [
+      "30-day money-back guarantee instead of a free tier",
+      "KVM 1 VPS includes 4 GB RAM, 50 GB NVMe, and 4 TB bandwidth",
+      "One-click Docker templates (n8n, Coolify, WordPress)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Intro promo rate requires 24–48 month prepay & jumps on renewal",
+        "detail": "Headline $2.99–$4.99/mo pricing requires multi-year billing upfront; monthly renewal rates are roughly 2x–3x higher."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "KVM 1 VPS / Premium",
+      "summary": "~$4.99/mo promo for 4 GB RAM + 4 TB bandwidth (renews higher after term)."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 5,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 0,
+      "paidIncludedUnits": 4000,
+      "overageUsdPerUnit": 0,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["Self-hosting Coolify + n8n cheaply", "High-bandwidth content sites", "Budget indie portfolios"],
+    "pros": ["Massive 4 TB bandwidth allowance", "Dirt-cheap KVM VPS specs", "Great for Coolify self-hosting"],
+    "cons": ["No free tier", "Multi-year lock-in for lowest rate"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["KVM", "bandwidth", "renewal"]
+  },
+  {
+    "slug": "supabase",
+    "name": "Supabase",
+    "tagline": "Open-source Postgres + Auth + Storage + Realtime backend platform",
+    "category": "databases",
+    "website": "https://supabase.com",
+    "pricingUrl": "https://supabase.com/pricing",
+    "affiliateKey": "supabase",
+    "hasFreeTier": true,
+    "freeTierScore": 7.9,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "2 free projects, 500 MB Postgres DB, 50k MAU Auth, 1 GB file storage",
+    "freeLimitsDetails": [
+      "Up to 2 active free projects per organization",
+      "500 MB Postgres database + 5 GB egress/mo",
+      "50,000 Monthly Active Users on built-in Auth",
+      "500,000 Edge Function invocations/mo"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Free projects pause automatically after 7 days of inactivity",
+        "detail": "If your app gets no database requests for 7 days, Supabase shuts the database down until you manually click Restore in the dashboard."
+      },
+      {
+        "severity": "medium",
+        "title": "Hard jump from $0 to $25/mo Pro",
+        "detail": "There is no $5 or $10 tier—removing the 7-day pause rule or exceeding 500 MB immediately costs $25/mo."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 25,
+      "planName": "Pro",
+      "summary": "$25/mo includes 8 GB database, 250 GB egress, 100k MAU, and no pausing."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 25,
+      "unitLabel": "GB stored",
+      "freeIncludedUnits": 0.5,
+      "paidIncludedUnits": 8,
+      "overageUsdPerUnit": 0.125,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["All-in-one SaaS MVPs", "Apps needing Auth + Postgres + Realtime", "Rapid AI prototyping"],
+    "pros": ["Postgres + Auth + Storage in one", "50k free MAU is huge", "Open-source & self-hostable"],
+    "cons": ["7-day idle pause breaks low-traffic apps", "$25/mo minimum jump", "Only 2 free projects"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["500 MB", "7 days", "$25"]
+  },
+  {
+    "slug": "neon",
+    "name": "Neon",
+    "tagline": "Serverless Postgres with database branching and true scale-to-zero",
+    "category": "databases",
+    "website": "https://neon.tech",
+    "pricingUrl": "https://neon.tech/pricing",
+    "affiliateKey": "neon",
+    "hasFreeTier": true,
+    "freeTierScore": 9.1,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "0.5 GB storage, 100 CU-hours/mo compute, 10+ projects, auto-wakes seamlessly",
+    "freeLimitsDetails": [
+      "Multiple free Postgres projects with branching",
+      "0.5 GB storage per project",
+      "Auto-suspends when idle and wakes transparently in <500ms (no manual un-pause)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Compute hours (CU-hrs) burn fast if a cron pings every minute",
+        "detail": "A background job querying the DB every 2 minutes prevents scale-to-zero and can exhaust monthly free CU-hours early."
+      },
+      {
+        "severity": "low",
+        "title": "Cold-wake latency of ~300–500ms",
+        "detail": "The first query after 5 minutes of idle time takes ~300–500ms while serverless compute resumes."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 19,
+      "planName": "Launch",
+      "summary": "$19/mo includes 10 GB storage and 300 CU-hours, then pay-as-you-go."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 19,
+      "unitLabel": "GB stored",
+      "freeIncludedUnits": 0.5,
+      "paidIncludedUnits": 10,
+      "overageUsdPerUnit": 0.35,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Side projects with sporadic traffic", "Next.js/Vercel Postgres apps", "CI/CD database branching"],
+    "pros": ["No manual 7-day unpause annoyance", "Instant copy-on-write DB branches", "Generous multi-project free tier"],
+    "cons": ["Compute-hour billing can be confusing", "Brief cold-start on first wake"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["0.5 GB", "Launch", "$19"]
+  },
+  {
+    "slug": "turso",
+    "name": "Turso",
+    "tagline": "Edge-hosted libSQL (SQLite) with massive free storage and multi-database support",
+    "category": "databases",
+    "website": "https://turso.tech",
+    "pricingUrl": "https://turso.tech/pricing",
+    "affiliateKey": "turso",
+    "hasFreeTier": true,
+    "freeTierScore": 9.4,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "5 GB total storage, 100 databases, 500M row reads, 10M row writes/mo",
+    "freeLimitsDetails": [
+      "5 GB free storage (10x Supabase & Neon's free storage)",
+      "Up to 100 separate databases (great for database-per-tenant)",
+      "500 million row reads and 10 million row writes per month"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Row-read counting catches unindexed full-table scans",
+        "detail": "A missing SQL index scanning 100k rows per request will burn through 500M row reads far faster than expected."
+      },
+      {
+        "severity": "low",
+        "title": "SQLite dialect rather than Postgres",
+        "detail": "No Postgres extensions like pgvector/PostGIS natively (though native libSQL vector search exists)."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Developer",
+      "summary": "$4.99/mo unlocks 9 GB storage, 2.5B row reads, and higher concurrency."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 5,
+      "unitLabel": "GB stored",
+      "freeIncludedUnits": 5,
+      "paidIncludedUnits": 9,
+      "overageUsdPerUnit": 0.75,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Read-heavy directories & SEO apps", "Database-per-tenant SaaS", "Ultra-low-cost edge apps"],
+    "pros": ["Huge 5 GB free storage", "Entry paid tier is only $5/mo", "Microsecond embedded replicas"],
+    "cons": ["Unindexed queries burn row-read quotas", "Not Postgres"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["5 GB", "500", "Developer"]
+  },
+  {
+    "slug": "mongodb-atlas",
+    "name": "MongoDB Atlas",
+    "tagline": "Managed document database with forever-free M0 shared clusters",
+    "category": "databases",
+    "website": "https://www.mongodb.com/atlas",
+    "pricingUrl": "https://www.mongodb.com/pricing",
+    "affiliateKey": "mongodb",
+    "hasFreeTier": true,
+    "freeTierScore": 7.5,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "512 MB shared M0 cluster, no credit card, Atlas Search & Vector Search included",
+    "freeLimitsDetails": [
+      "512 MB storage on forever-free M0 cluster",
+      "Shared RAM and vCPU with 500 max connections",
+      "Includes basic Atlas Vector Search for AI prototypes"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Free M0 clusters pause after 60 days of inactivity",
+        "detail": "Far more forgiving than Supabase's 7 days, but idle projects still auto-pause after 60 days."
+      },
+      {
+        "severity": "medium",
+        "title": "Steep cost jump for dedicated clusters (~$57/mo M10)",
+        "detail": "Flex/shared tiers are cheap ($9–$30/mo), but dedicated production M10 clusters jump to ~$57/mo quickly."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 9,
+      "planName": "Flex / Dedicated",
+      "summary": "Flex starts ~$8–$10/mo usage-based; dedicated M10 starts at ~$57/mo."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 10,
+      "unitLabel": "GB stored",
+      "freeIncludedUnits": 0.5,
+      "paidIncludedUnits": 5,
+      "overageUsdPerUnit": 0.25,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Unstructured JSON & scraping pipelines", "Node.js document apps", "Quick RAG prototypes"],
+    "pros": ["Generous 60-day idle window", "Flexible schema for scraped data", "Built-in vector search"],
+    "cons": ["Dedicated cluster pricing gets pricey fast", "512 MB free cap"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["512 MB", "M0", "Dedicated"]
+  },
+  {
+    "slug": "upstash-redis",
+    "name": "Upstash Redis",
+    "tagline": "HTTP/REST serverless Redis built for edge rate-limiting and caching",
+    "category": "databases",
+    "website": "https://upstash.com",
+    "pricingUrl": "https://upstash.com/pricing",
+    "affiliateKey": "upstash",
+    "hasFreeTier": true,
+    "freeTierScore": 8.6,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "500,000 commands/mo, 256 MB storage, REST API for serverless/edge",
+    "freeLimitsDetails": [
+      "500,000 Redis commands per month free",
+      "256 MB max data size & 10 GB bandwidth/mo",
+      "Works over HTTP in Cloudflare Workers & Vercel Edge"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Per-command pricing spikes on chatty queues (BullMQ)",
+        "detail": "Polling workers like BullMQ fire millions of commands per week; pay-as-you-go ($0.20 per 100k commands) can surprise you unless you switch to Fixed plans."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 10,
+      "planName": "Pay-As-You-Go / Fixed",
+      "summary": "$0.20 per 100k commands (capped), or Fixed plans starting at $10/mo unlimited commands."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 10,
+      "unitLabel": "GB stored",
+      "freeIncludedUnits": 0.25,
+      "paidIncludedUnits": 1,
+      "overageUsdPerUnit": 8,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["API rate limiting", "Serverless page caching", "Edge session stores"],
+    "pros": ["Works natively in Edge runtimes", "Zero idle compute waste", "Clean $10/mo Fixed tier"],
+    "cons": ["Expensive per GB vs Postgres", "Avoid polling queues on pay-per-command"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["500,000", "256 MB", "$0.20"]
+  },
+  {
+    "slug": "planetscale",
+    "name": "PlanetScale",
+    "tagline": "High-scale Vitess MySQL & Postgres — NO free tier available",
+    "category": "databases",
+    "website": "https://planetscale.com",
+    "pricingUrl": "https://planetscale.com/pricing",
+    "affiliateKey": "planetscale",
+    "hasFreeTier": false,
+    "freeTierScore": 1.0,
+    "creditCardRequired": true,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "NO FREE TIER — Hobby tier was permanently discontinued",
+    "freeLimitsDetails": [
+      "Free Hobby plan was discontinued in 2024",
+      "Paid Scaler Pro starts at $39/mo (10 GB storage, unlimited row reads)",
+      "Enterprise-grade zero-downtime schema migrations & sharding"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Zero free tier — $39/mo minimum entry",
+        "detail": "Many older tutorials still recommend PlanetScale's free tier, which no longer exists. Choose Neon, Turso, or Supabase for $0 side projects."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 39,
+      "planName": "Scaler Pro",
+      "summary": "$39/mo includes dedicated compute, 10 GB storage, and unlimited row reads."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 39,
+      "unitLabel": "GB stored",
+      "freeIncludedUnits": 0,
+      "paidIncludedUnits": 10,
+      "overageUsdPerUnit": 1.5,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["Revenue-generating scaleups", "High-throughput MySQL workloads", "Zero-downtime migrations"],
+    "pros": ["Rock-solid Vitess reliability", "Unlimited row reads on Scaler Pro", "Great branching DX"],
+    "cons": ["No free tier at all", "$39/mo floor is steep for MVPs"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Scaler Pro", "$39", "Pricing"]
+  },
+  {
+    "slug": "firebase-firestore",
+    "name": "Firebase Firestore",
+    "tagline": "Google's realtime NoSQL database with generous daily Spark limits",
+    "category": "databases",
+    "website": "https://firebase.google.com",
+    "pricingUrl": "https://firebase.google.com/pricing",
+    "affiliateKey": "firebase",
+    "hasFreeTier": true,
+    "freeTierScore": 8.4,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "1 GB storage, 50k reads/day, 20k writes/day, 20k deletes/day (Spark plan)",
+    "freeLimitsDetails": [
+      "1 GiB stored data completely free (no credit card on Spark)",
+      "50,000 document reads and 20,000 writes per day (~1.5M reads/mo)",
+      "10 GiB outbound network egress per month"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "No hard spending cap on Blaze pay-as-you-go plan",
+        "detail": "Upgrading to Blaze unlocks external API calls from Cloud Functions, but Google Cloud budget alerts do NOT automatically stop billing during an infinite-loop bug."
+      },
+      {
+        "severity": "medium",
+        "title": "Cloud Functions cannot call external APIs on Spark Free",
+        "detail": "Outbound networking to third-party APIs requires attaching a credit card and switching to Blaze."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Blaze (Pay-as-you-go)",
+      "summary": "Keeps free daily quotas, then $0.06/100k reads and $0.18/GB storage."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 5,
+      "unitLabel": "GB stored",
+      "freeIncludedUnits": 1,
+      "paidIncludedUnits": 5,
+      "overageUsdPerUnit": 0.18,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Mobile + web realtime apps", "Solo prototypes needing 1 GB free", "Google Cloud ecosystems"],
+    "pros": ["1 GB free without credit card", "Never auto-pauses on inactivity", "Instant realtime listeners"],
+    "cons": ["No hard kill-switch on Blaze bills", "NoSQL joins are awkward"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["50K", "20K", "Spark", "Blaze"]
+  },
+  {
+    "slug": "clerk",
+    "name": "Clerk",
+    "tagline": "Polished drop-in Auth UI components with 10,000 free MAU",
+    "category": "auth",
+    "website": "https://clerk.com",
+    "pricingUrl": "https://clerk.com/pricing",
+    "affiliateKey": "clerk",
+    "hasFreeTier": true,
+    "freeTierScore": 8.5,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "10,000 Monthly Active Users free, prebuilt React/Next.js UI, social logins",
+    "freeLimitsDetails": [
+      "10,000 Monthly Active Users (MAU) completely free",
+      "Prebuilt sign-in, sign-up, and user profile UI components",
+      "Commercial production use permitted on Free"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Rapid cost scaling past 10k MAU + B2B add-on fees",
+        "detail": "Pro starts at $25/mo + $0.02/MAU over 10k; at 100k MAU your auth bill reaches ~$1,825/mo before Enterprise SSO add-ons."
+      },
+      {
+        "severity": "low",
+        "title": "Clerk branding on Free tier",
+        "detail": "Removing the 'Secured by Clerk' badge and using custom domain restrictions requires upgrading to Pro ($25/mo)."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 25,
+      "planName": "Pro",
+      "summary": "$25/mo includes 10,000 MAU, then $0.02 per additional MAU."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 25,
+      "unitLabel": "k MAU",
+      "freeIncludedUnits": 10,
+      "paidIncludedUnits": 10,
+      "overageUsdPerUnit": 20,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Next.js SaaS MVPs", "B2B apps with <10k high-ARPU users", "Fastest auth setup"],
+    "pros": ["Ship auth in 10 minutes", "Best prebuilt UI components", "10k free MAU is generous for B2B"],
+    "cons": ["Expensive for consumer apps at 50k–100k+ MAU", "Vendor lock-in on user sessions"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["10,000", "$25", "$0.02"]
+  },
+  {
+    "slug": "supabase-auth",
+    "name": "Supabase Auth",
+    "tagline": "Postgres-integrated Auth with 50,000 free MAU and Row Level Security",
+    "category": "auth",
+    "website": "https://supabase.com/auth",
+    "pricingUrl": "https://supabase.com/pricing",
+    "affiliateKey": "supabase",
+    "hasFreeTier": true,
+    "freeTierScore": 9.0,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "50,000 Monthly Active Users free, social OAuth, Postgres RLS integration",
+    "freeLimitsDetails": [
+      "50,000 Monthly Active Users free (5x Clerk's free MAU)",
+      "Pro ($25/mo) includes 100,000 MAU, then only $0.00325/MAU",
+      "Tightly integrated with Postgres Row Level Security (RLS)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Built-in SMTP capped at 2 emails/hour on Free",
+        "detail": "Default confirmation/password-reset emails hit a strict ~2/hour rate limit—you MUST plug in custom SMTP (like Resend or Amazon SES) before launching."
+      },
+      {
+        "severity": "medium",
+        "title": "Project pauses after 7 idle days on Free",
+        "detail": "Because Auth lives inside your Supabase project, 7 days without traffic pauses login too."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 25,
+      "planName": "Pro",
+      "summary": "$25/mo includes 100,000 MAU, then $3.25 per 1,000 additional MAU."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 25,
+      "unitLabel": "k MAU",
+      "freeIncludedUnits": 50,
+      "paidIncludedUnits": 100,
+      "overageUsdPerUnit": 3.25,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Consumer apps expecting high MAU", "Teams already on Supabase Postgres", "Cost-sensitive scaling"],
+    "pros": ["50k free MAU, 100k on $25 Pro", "6x cheaper than Clerk at 100k+ MAU", "Data stays in your Postgres DB"],
+    "cons": ["Must configure custom SMTP immediately", "No drop-in UI as polished as Clerk"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["50,000", "100,000", "$0.00325"]
+  },
+  {
+    "slug": "auth0",
+    "name": "Auth0",
+    "tagline": "Enterprise identity platform with a big free tier and infamous B2B pricing cliffs",
+    "category": "auth",
+    "website": "https://auth0.com",
+    "pricingUrl": "https://auth0.com/pricing",
+    "affiliateKey": "auth0",
+    "hasFreeTier": true,
+    "freeTierScore": 6.5,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "25,000 free MAU, unlimited social logins, up to 5 Actions",
+    "freeLimitsDetails": [
+      "25,000 Monthly Active Users on Free",
+      "Custom domains NOT included on Free",
+      "Industry-standard compliance (SOC2, HIPAA, Enterprise SAML)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Massive B2B / Enterprise cliff ($240–$800+/mo quickly)",
+        "detail": "As soon as you need custom domains, MFA, or B2B Organizations, Auth0 Essentials/Professional ramps steeply—often 5x–10x pricier than Supabase or self-hosted Auth."
+      },
+      {
+        "severity": "medium",
+        "title": "No custom domain on Free tier",
+        "detail": "Users get redirected to *.auth0.com on Free unless you upgrade to a paid tier."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 35,
+      "planName": "B2C Essentials",
+      "summary": "Starts at $35/mo for 500–1,000 MAU on Essentials; ramps sharply with volume & B2B features."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 35,
+      "unitLabel": "k MAU",
+      "freeIncludedUnits": 25,
+      "paidIncludedUnits": 25,
+      "overageUsdPerUnit": 35,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Enterprise compliance checklists", "Large teams needing Okta/SAML"],
+    "pros": ["25k free B2C MAU", "Battle-tested security & compliance"],
+    "cons": ["Notorious pricing cliff once you outgrow Free", "Complex legacy dashboard"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["25,000", "Essentials", "$35"]
+  },
+  {
+    "slug": "better-auth",
+    "name": "Better Auth",
+    "tagline": "Modern open-source TypeScript auth library — $0 forever at any MAU",
+    "category": "auth",
+    "website": "https://www.better-auth.com",
+    "pricingUrl": "https://www.better-auth.com",
+    "affiliateKey": "better-auth",
+    "hasFreeTier": true,
+    "freeTierScore": 10.0,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "MIT Open Source — Unlimited MAU, Organizations, 2FA, and Passkeys for $0",
+    "freeLimitsDetails": [
+      "100% open-source library running inside your own app & database",
+      "Unlimited MAU, B2B organizations, RBAC, and passkeys for $0",
+      "Works with Postgres, SQLite/Turso, MySQL, Prisma, and Drizzle"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "low",
+        "title": "You own email delivery and UI components",
+        "detail": "You still pair it with an email API (Resend/SES) and your own login forms—takes ~1–2 hours longer to wire up than Clerk."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 0,
+      "planName": "Open Source (MIT)",
+      "summary": "$0/mo forever—your only cost is your existing database & transactional email."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "k MAU",
+      "freeIncludedUnits": 10000,
+      "paidIncludedUnits": 10000,
+      "overageUsdPerUnit": 0,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Zero-cliff indie SaaS", "High-MAU consumer apps", "Teams owning their user table"],
+    "pros": ["Literally $0 at 1M+ users", "No vendor lock-in", "Built-in plugins for Orgs, 2FA, Stripe"],
+    "cons": ["You host and maintain auth routes", "Slightly more initial setup than Clerk"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Open Source", "TypeScript"]
+  },
+  {
+    "slug": "firebase-auth",
+    "name": "Firebase Auth",
+    "tagline": "Google Identity Platform with 50,000 free MAU for email & social logins",
+    "category": "auth",
+    "website": "https://firebase.google.com/products/auth",
+    "pricingUrl": "https://firebase.google.com/pricing",
+    "affiliateKey": "firebase",
+    "hasFreeTier": true,
+    "freeTierScore": 8.7,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "50,000 free MAU for Email/Password & OAuth; paid SMS OTP",
+    "freeLimitsDetails": [
+      "50,000 Monthly Active Users free on Spark & Blaze",
+      "Unlimited Google, Apple, GitHub, and Email/Password logins under 50k MAU",
+      "Beyond 50k MAU: ~$0.0055/MAU (far cheaper than Clerk/Auth0)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Phone/SMS OTP billing can be exploited by SMS pumping",
+        "detail": "SMS verification now requires Blaze billing and charges per SMS (~$0.01–$0.06+); bots can rack up huge bills if App Check & region limits aren't enabled."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Identity Platform (Blaze)",
+      "summary": "Free up to 50k MAU, then ~$5.50 per 1,000 additional MAU."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 5,
+      "unitLabel": "k MAU",
+      "freeIncludedUnits": 50,
+      "paidIncludedUnits": 50,
+      "overageUsdPerUnit": 5.5,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Mobile apps (iOS/Android)", "Consumer apps scaling past 20k MAU"],
+    "pros": ["50k free MAU forever", "Affordable scaling past 50k", "Rock-solid Google uptime"],
+    "cons": ["SMS OTP abuse risk", "Tied closely to Firebase SDK patterns"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["50,000", "Identity Platform", "SMS"]
+  },
+  {
+    "slug": "resend",
+    "name": "Resend",
+    "tagline": "Developer-first transactional email API with React Email support",
+    "category": "email",
+    "website": "https://resend.com",
+    "pricingUrl": "https://resend.com/pricing",
+    "affiliateKey": "resend",
+    "hasFreeTier": true,
+    "freeTierScore": 8.4,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "3,000 emails/mo free, strictly capped at 100 emails/day & 1 domain",
+    "freeLimitsDetails": [
+      "3,000 transactional emails per month free",
+      "1 custom sending domain included on Free",
+      "Best-in-class React Email templates & API DX"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Strict 100 emails/day hard cap on Free",
+        "detail": "Even though it says 3,000/month, a single launch day with 120 signups will block emails #101–120 until midnight unless you upgrade to $20/mo Pro."
+      },
+      {
+        "severity": "low",
+        "title": "1-day log retention on Free",
+        "detail": "Free tier only retains delivery logs for 24 hours, making delayed debugging hard."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 20,
+      "planName": "Pro",
+      "summary": "$20/mo includes 50,000 emails/mo with no daily cap and $0.90 per extra 1k."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 20,
+      "unitLabel": "k emails / mo",
+      "freeIncludedUnits": 3,
+      "paidIncludedUnits": 50,
+      "overageUsdPerUnit": 0.9,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Modern TypeScript/Next.js SaaS", "Auth & receipt emails", "Clean React Email templates"],
+    "pros": ["Gorgeous DX & docs", "No credit card needed", "Fast deliverability setup"],
+    "cons": ["100/day cap breaks launch spikes", "$20/mo floor vs $0.10/1k on SES"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["3,000", "100", "$20", "50,000"]
+  },
+  {
+    "slug": "amazon-ses",
+    "name": "Amazon SES",
+    "tagline": "Cheapest high-volume email infrastructure on Earth ($0.10 per 1,000 emails)",
+    "category": "email",
+    "website": "https://aws.amazon.com/ses/",
+    "pricingUrl": "https://aws.amazon.com/ses/pricing/",
+    "affiliateKey": "aws-ses",
+    "hasFreeTier": true,
+    "freeTierScore": 8.9,
+    "creditCardRequired": true,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "3,000 free sends/mo for 12 months, then $0.10 per 1,000 emails ($10 for 100k!)",
+    "freeLimitsDetails": [
+      "3,000 message charges free/month for first 12 months",
+      "Only $0.10 per 1,000 emails forever after (10x–20x cheaper than SaaS APIs)",
+      "No monthly base fee—pure pay-as-you-go"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Starts in Sandbox mode — manual AWS approval required",
+        "detail": "New accounts can only email verified addresses until you submit a production access request explaining your bounce-handling workflow."
+      },
+      {
+        "severity": "medium",
+        "title": "No built-in UI, analytics dashboard, or template editor",
+        "detail": "You must configure SNS webhooks for bounce/complaint handling yourself or pair it with a wrapper."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 1,
+      "planName": "Pay-As-You-Go",
+      "summary": "$0.10 per 1,000 emails sent; 100,000 emails costs just $10/mo."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "k emails / mo",
+      "freeIncludedUnits": 3,
+      "paidIncludedUnits": 0,
+      "overageUsdPerUnit": 0.1,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["High-volume newsletters & digests", "Cost-obsessed indie hackers", "Custom SMTP for Supabase/Better Auth"],
+    "pros": ["Unbeatable $0.10 per 1k pricing", "Zero monthly base fee", "Rock-solid AWS reliability"],
+    "cons": ["Annoying sandbox approval step", "Zero UI or built-in log viewer"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["$0.10", "3,000", "1,000"]
+  },
+  {
+    "slug": "brevo",
+    "name": "Brevo",
+    "tagline": "Transactional SMTP + marketing email with 300 free emails per day",
+    "category": "email",
+    "website": "https://www.brevo.com",
+    "pricingUrl": "https://www.brevo.com/pricing/",
+    "affiliateKey": "brevo",
+    "hasFreeTier": true,
+    "freeTierScore": 8.3,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "300 emails/day (~9,000/mo) free forever, unlimited contacts",
+    "freeLimitsDetails": [
+      "300 emails per day (~9,000/month) completely free",
+      "Store up to 100,000 contacts on Free (priced by send volume, not list size)",
+      "Includes both transactional SMTP/API and marketing campaigns"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Brevo footer logo stamped on Free emails",
+        "detail": "Marketing emails include a Brevo branding badge on Free; removing it requires Starter + add-on (~$21/mo)."
+      },
+      {
+        "severity": "low",
+        "title": "300/day daily throttle",
+        "detail": "Sending a 1,500-subscriber newsletter requires upgrading to the Starter plan ($9/mo)."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 9,
+      "planName": "Starter",
+      "summary": "$9/mo starts at 5,000 emails/mo with no daily limit; scales smoothly by send volume."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 9,
+      "unitLabel": "k emails / mo",
+      "freeIncludedUnits": 9,
+      "paidIncludedUnits": 20,
+      "overageUsdPerUnit": 0.65,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Bootstrapped newsletters with big lists", "SMTP + marketing in one account", "Early SaaS"],
+    "pros": ["3x Resend's daily free cap (300/day)", "Doesn't punish large contact lists", "Low $9/mo Starter tier"],
+    "cons": ["Branding watermark on Free", "UI feels heavier than Resend"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["300", "$9", "Starter"]
+  },
+  {
+    "slug": "postmark",
+    "name": "Postmark",
+    "tagline": "Gold-standard inbox deliverability for critical transactional emails",
+    "category": "email",
+    "website": "https://postmarkapp.com",
+    "pricingUrl": "https://postmarkapp.com/pricing",
+    "affiliateKey": "postmark",
+    "hasFreeTier": true,
+    "freeTierScore": 6.2,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "100 emails/month Developer tier — built for testing, not production",
+    "freeLimitsDetails": [
+      "100 free emails per month on Developer tier",
+      "45 days of full email content & delivery logs",
+      "Industry-leading speed and inbox placement"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "100/month free limit forces $15/mo paid plan immediately on launch",
+        "detail": "Postmark is essentially paid-only for live apps, starting at $15/mo for 10,000 emails."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 15,
+      "planName": "Basic 10K",
+      "summary": "$15/mo for 10,000 emails/mo, then $1.80 per extra 1,000 emails."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 15,
+      "unitLabel": "k emails / mo",
+      "freeIncludedUnits": 0.1,
+      "paidIncludedUnits": 10,
+      "overageUsdPerUnit": 1.8,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["Password resets & billing receipts", "Revenue SaaS where inbox placement is critical"],
+    "pros": ["Best deliverability in the industry", "45-day full message logs", "Strict spam policing keeps IPs clean"],
+    "cons": ["Tiny 100/mo free tier", "Expensive for bulk marketing"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["100", "$15", "10,000"]
+  },
+  {
+    "slug": "mailgun",
+    "name": "Mailgun",
+    "tagline": "Veteran developer email API with inbound routing and 100/day free sends",
+    "category": "email",
+    "website": "https://www.mailgun.com",
+    "pricingUrl": "https://www.mailgun.com/pricing/",
+    "affiliateKey": "mailgun",
+    "hasFreeTier": true,
+    "freeTierScore": 6.8,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "100 emails/day (~3,000/mo), 1 custom domain, 1-day log retention",
+    "freeLimitsDetails": [
+      "100 emails/day free without credit card",
+      "1 custom sending domain",
+      "Basic inbound email parsing & routing APIs on paid plans"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Entry Basic plan jumps to $15/mo for only 10k emails",
+        "detail": "Foundation ($35/mo for 50k) is needed for full inbound routing and decent log retention."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 15,
+      "planName": "Basic",
+      "summary": "$15/mo for 10,000 emails; $35/mo Foundation for 50,000 emails."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 15,
+      "unitLabel": "k emails / mo",
+      "freeIncludedUnits": 3,
+      "paidIncludedUnits": 10,
+      "overageUsdPerUnit": 1.2,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Inbound email parsing apps", "Legacy SaaS integrations"],
+    "pros": ["Mature inbound email webhooks", "100/day free without card"],
+    "cons": ["Shorter logs & older DX vs Resend", "Pricier than SES & Brevo"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["100", "$15", "$35"]
+  },
+  {
+    "slug": "kit",
+    "name": "Kit (ConvertKit)",
+    "tagline": "Creator newsletter & automation platform with 10,000 free subscribers",
+    "category": "email",
+    "website": "https://kit.com",
+    "pricingUrl": "https://kit.com/pricing",
+    "affiliateKey": "kit",
+    "hasFreeTier": true,
+    "freeTierScore": 8.8,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "Up to 10,000 subscribers free, unlimited broadcasts, built-in ad/sponsor network",
+    "freeLimitsDetails": [
+      "10,000 newsletter subscribers completely free",
+      "Unlimited email broadcasts and landing pages",
+      "Access to Creator Network recommendations for organic growth"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Visual automations & sequences locked to Paid ($29/mo+)",
+        "detail": "Free tier includes only 1 basic visual automation and 1 email sequence; multi-step drip funnels require upgrading."
+      },
+      {
+        "severity": "medium",
+        "title": "Subscriber-based pricing climbs steeply past 10k",
+        "detail": "At 25k–50k subscribers, Creator plans reach $199–$379/mo—much higher than send-based tools like Brevo or SES."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 29,
+      "planName": "Creator",
+      "summary": "$29/mo (up to 1k subs with full automations); scales with subscriber count."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 29,
+      "unitLabel": "k emails / mo",
+      "freeIncludedUnits": 20,
+      "paidIncludedUnits": 40,
+      "overageUsdPerUnit": 1.5,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Automated niche newsletters", "Digital product & info creators", "Monetizing via Sponsor Network"],
+    "pros": ["Massive 10,000 free subscriber ceiling", "Built-in cross-promotion growth network", "Great deliverability"],
+    "cons": ["Visual automations paywalled", "Gets pricey for large unmonetized lists"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["10,000", "Newsletter", "Creator"]
+  },
+  {
+    "slug": "cloudflare-r2",
+    "name": "Cloudflare R2",
+    "tagline": "S3-compatible object storage with $0 egress bandwidth fees forever",
+    "category": "storage",
+    "website": "https://www.cloudflare.com/developer-platform/products/r2/",
+    "pricingUrl": "https://developers.cloudflare.com/r2/pricing/",
+    "affiliateKey": "cloudflare",
+    "hasFreeTier": true,
+    "freeTierScore": 9.7,
+    "creditCardRequired": true,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "10 GB/mo storage, 1M Class A ops, 10M Class B ops, $0 egress forever",
+    "freeLimitsDetails": [
+      "10 GB/month Always Free storage",
+      "1,000,000 Class A (write) & 10,000,000 Class B (read) ops/mo",
+      "ZERO egress fees at any scale ($0.015/GB storage above 10 GB)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Requires a credit card on file to activate R2",
+        "detail": "Even if you stay inside the 10 GB free allowance, Cloudflare requires a payment method before creating your first bucket."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 1,
+      "planName": "Pay-As-You-Go",
+      "summary": "$0.015/GB/mo storage above 10 GB; $0 egress fees."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 10,
+      "paidIncludedUnits": 10,
+      "overageUsdPerUnit": 0.015,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["User-uploaded images & videos", "AI-generated media hosting", "Replacing pricey AWS S3 buckets"],
+    "pros": ["$0 egress saves 80–95% vs AWS S3", "Drop-in S3 SDK compatible", "Generous 10 GB Always Free"],
+    "cons": ["Credit card required to enable", "Fewer enterprise lifecycle features than S3"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["10 GB", "$0.015", "egress"]
+  },
+  {
+    "slug": "backblaze-b2",
+    "name": "Backblaze B2",
+    "tagline": "Ultra-cheap S3-compatible storage ($6/TB) with 3x free egress",
+    "category": "storage",
+    "website": "https://www.backblaze.com/cloud-storage",
+    "pricingUrl": "https://www.backblaze.com/cloud-storage/pricing",
+    "affiliateKey": "backblaze",
+    "hasFreeTier": true,
+    "freeTierScore": 9.3,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "10 GB free storage (no credit card), free egress up to 3x stored data",
+    "freeLimitsDetails": [
+      "10 GB free storage with no credit card required",
+      "Free daily downloads (1 GB/day on Free; 3x average monthly storage on Paid)",
+      "Zero egress fees when fronted by Cloudflare CDN (Bandwidth Alliance)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "low",
+        "title": "Direct egress above 3x stored volume costs $0.01/GB",
+        "detail": "Put Cloudflare in front of your B2 bucket to make egress completely free via the Bandwidth Alliance."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 1,
+      "planName": "Pay-As-You-Go",
+      "summary": "$0.006/GB/mo ($6/TB)—less than half the price of Cloudflare R2 & a quarter of S3."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 10,
+      "paidIncludedUnits": 10,
+      "overageUsdPerUnit": 0.006,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Large backups & archives", "Video/audio storage at TB scale", "No-credit-card 10 GB prototypes"],
+    "pros": ["Cheapest storage at $6/TB", "No credit card for first 10 GB", "Free egress via Cloudflare"],
+    "cons": ["1 GB/day download cap without card", "Slightly slower global edge without CDN"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["10 GB", "$6", "3x"]
+  },
+  {
+    "slug": "aws-s3",
+    "name": "AWS S3",
+    "tagline": "Industry-standard object storage with notorious egress bandwidth fees",
+    "category": "storage",
+    "website": "https://aws.amazon.com/s3/",
+    "pricingUrl": "https://aws.amazon.com/s3/pricing/",
+    "affiliateKey": "aws-s3",
+    "hasFreeTier": true,
+    "freeTierScore": 4.8,
+    "creditCardRequired": true,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "5 GB storage for 12 months ONLY, then $0.023/GB storage + $0.09/GB egress",
+    "freeLimitsDetails": [
+      "5 GB Standard storage, 20,000 GET, 2,000 PUT for first 12 months",
+      "100 GB free internet egress/mo across all AWS services",
+      "Unmatched ecosystem integrations & 11 nines durability"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Brutal $0.09/GB egress fee ($90 per TB downloaded)",
+        "detail": "Serving 1 TB of user images directly from S3 costs ~$90 in egress alone—compared to $0 on Cloudflare R2."
+      },
+      {
+        "severity": "high",
+        "title": "Free tier silently expires after 12 months",
+        "detail": "After year 1, every GB and API request starts billing your credit card automatically."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 2,
+      "planName": "Standard",
+      "summary": "$0.023/GB storage + $0.09/GB outbound egress after 100 GB."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 5,
+      "paidIncludedUnits": 5,
+      "overageUsdPerUnit": 0.113,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Enterprise AWS workloads", "Compliance & deep Glacier archiving"],
+    "pros": ["Universal industry standard", "Every tool supports S3 natively"],
+    "cons": ["Expensive $0.09/GB egress trap", "Free tier expires after 12 months", "Complex IAM setup"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["5 GB", "$0.023", "$0.09"]
+  },
+  {
+    "slug": "supabase-storage",
+    "name": "Supabase Storage",
+    "tagline": "Postgres RLS-protected file buckets built right into Supabase",
+    "category": "storage",
+    "website": "https://supabase.com/storage",
+    "pricingUrl": "https://supabase.com/pricing",
+    "affiliateKey": "supabase",
+    "hasFreeTier": true,
+    "freeTierScore": 7.4,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "1 GB storage, 5 GB bandwidth/mo, 50 MB max file size on Free",
+    "freeLimitsDetails": [
+      "1 GB free file storage integrated with Supabase Auth permissions",
+      "50 MB maximum file upload size on Free",
+      "Pro ($25/mo) includes 100 GB storage and image transformations"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Only 5 GB egress on Free — media-heavy apps hit the wall fast",
+        "detail": "A single 2 MB hero image loaded 2,500 times consumes your entire monthly free bandwidth."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 25,
+      "planName": "Pro",
+      "summary": "$25/mo includes 100 GB storage + 250 GB egress ($0.09/GB overage)."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 25,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 5,
+      "paidIncludedUnits": 250,
+      "overageUsdPerUnit": 0.09,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Avatars & small user documents inside Supabase apps"],
+    "pros": ["SQL-based Row Level Security on files", "Zero extra credentials if using Supabase"],
+    "cons": ["Tiny 1 GB storage & 5 GB egress on Free", "$0.09/GB egress overages"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["1 GB", "100 GB", "$25"]
+  },
+  {
+    "slug": "uploadthing",
+    "name": "UploadThing",
+    "tagline": "Type-safe Next.js file uploads with 2 GB free storage",
+    "category": "storage",
+    "website": "https://uploadthing.com",
+    "pricingUrl": "https://uploadthing.com/pricing",
+    "affiliateKey": "uploadthing",
+    "hasFreeTier": true,
+    "freeTierScore": 8.0,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "2 GB storage, unlimited uploads/apps, built-in React/Next.js dropzones",
+    "freeLimitsDetails": [
+      "2 GB free storage without a credit card",
+      "End-to-end TypeScript file router & presigned URL security",
+      "$10/mo Paid tier jumps directly to 100 GB storage"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "low",
+        "title": "Higher per-GB cost at multi-terabyte scale vs R2/B2",
+        "detail": "At 1 TB+, raw Cloudflare R2 ($15/mo) or Backblaze B2 ($6/mo) is significantly cheaper than managed upload wrappers."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 10,
+      "planName": "App Pro",
+      "summary": "$10/mo includes 100 GB storage, then $0.08/GB."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 10,
+      "unitLabel": "GB / mo",
+      "freeIncludedUnits": 2,
+      "paidIncludedUnits": 100,
+      "overageUsdPerUnit": 0.08,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Next.js SaaS needing fast type-safe uploads", "Small user file workflows"],
+    "pros": ["Ship uploads in 15 minutes", "Affordable $10/mo 100 GB step-up", "No AWS IAM headaches"],
+    "cons": ["Less flexible than raw S3/R2 for multi-TB video"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["2 GB", "$10", "100 GB"]
+  },
+  {
+    "slug": "google-gemini-api",
+    "name": "Google Gemini API",
+    "tagline": "Generous no-card free tier with huge context windows and ultra-low Flash pricing",
+    "category": "ai-apis",
+    "website": "https://ai.google.dev",
+    "pricingUrl": "https://ai.google.dev/pricing",
+    "affiliateKey": "google-gemini",
+    "hasFreeTier": true,
+    "freeTierScore": 9.3,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "Free API key (no card) with daily request caps on Flash models; paid ~$0.30/1M blended",
+    "freeLimitsDetails": [
+      "Generous free tier on Gemini Flash models without entering a credit card",
+      "1M+ token context windows with built-in context caching",
+      "Paid Flash tier costs pennies per million tokens with zero data training"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Free tier prompts may be used by Google to improve models",
+        "detail": "Do NOT send confidential customer PII on the Free tier—enabling Pay-As-You-Go billing opts your API prompts out of model training."
+      },
+      {
+        "severity": "medium",
+        "title": "Strict RPM/RPD caps on Free tier",
+        "detail": "Production apps with concurrent users quickly hit 429 rate-limit errors on Free until billing is linked."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 1,
+      "planName": "Pay-As-You-Go (Flash)",
+      "summary": "~$0.30 blended per 1M tokens (Flash); ~$2–$4/1M for flagship Pro reasoning."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "M tokens / mo",
+      "freeIncludedUnits": 5,
+      "paidIncludedUnits": 0,
+      "overageUsdPerUnit": 0.35,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Automated scraping/extraction agents", "Long-context PDF/video workflows", "Zero-cost AI prototypes"],
+    "pros": ["Real free API tier with no card", "Cheapest high-speed multimodal models", "Massive context window"],
+    "cons": ["Free tier logs prompts for product improvement", "Strict free RPM limits"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Free tier", "Flash", "tokens"]
+  },
+  {
+    "slug": "openai-api",
+    "name": "OpenAI API",
+    "tagline": "Industry-default GPT models — prepaid credit required, no permanent free API tier",
+    "category": "ai-apis",
+    "website": "https://platform.openai.com",
+    "pricingUrl": "https://openai.com/api/pricing/",
+    "affiliateKey": "openai",
+    "hasFreeTier": false,
+    "freeTierScore": 4.2,
+    "creditCardRequired": true,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "No free API tier — requires $5 minimum prepaid credit (mini models ~$0.40/1M blended)",
+    "freeLimitsDetails": [
+      "ChatGPT Plus ($20/mo) does NOT include API credits",
+      "Requires minimum $5 prepaid API balance to unlock Tier 1",
+      "50% Batch API discount & prompt caching for automated offline jobs"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "ChatGPT subscription does NOT cover API usage",
+        "detail": "Beginners frequently assume paying $20/mo for ChatGPT unlocks the API—API billing is completely separate and prepaid."
+      },
+      {
+        "severity": "medium",
+        "title": "Reasoning & flagship models cost 15x–30x more than mini tiers",
+        "detail": "Accidentally routing background tasks to flagship/reasoning models instead of mini/nano models can drain $100+ overnight."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Prepaid Tier 1",
+      "summary": "$5 minimum credit; ~$0.45/1M blended on mini models, ~$5–$10/1M on flagship."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "M tokens / mo",
+      "freeIncludedUnits": 0,
+      "paidIncludedUnits": 0,
+      "overageUsdPerUnit": 0.6,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["Structured JSON outputs", "Broadest third-party SDK support", "Batch processing jobs"],
+    "pros": ["Ubiquitous SDK compatibility", "Strong structured outputs & caching", "50% Batch API discount"],
+    "cons": ["No free API tier", "Tier-based rate limits until you spend $50+"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["pricing", "Batch", "tokens"]
+  },
+  {
+    "slug": "anthropic-claude-api",
+    "name": "Anthropic Claude API",
+    "tagline": "Top-tier coding and writing quality with premium token pricing",
+    "category": "ai-apis",
+    "website": "https://www.anthropic.com/api",
+    "pricingUrl": "https://www.anthropic.com/pricing#api",
+    "affiliateKey": "anthropic",
+    "hasFreeTier": false,
+    "freeTierScore": 4.0,
+    "creditCardRequired": true,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "No ongoing free API tier — prepaid $5 credit; Haiku ~$1.20/1M, Sonnet ~$6/1M blended",
+    "freeLimitsDetails": [
+      "Prepaid API credits starting at $5 (separate from Claude Pro)",
+      "90% prompt caching discount for repeated system prompts/docs",
+      "50% Batch API discount for asynchronous pipelines"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Output tokens are 5x pricier than input tokens ($15/1M on Sonnet)",
+        "detail": "Generating long articles or large code files on Sonnet/Opus costs significantly more than Flash/DeepSeek unless you use Haiku + prompt caching."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Prepaid API",
+      "summary": "$5 minimum credit; ~$1.50/1M blended (Haiku) to ~$6/1M blended (Sonnet)."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "M tokens / mo",
+      "freeIncludedUnits": 0,
+      "paidIncludedUnits": 0,
+      "overageUsdPerUnit": 2.2,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["Code generation agents", "Nuanced human-like copywriting", "Complex agent tool calling"],
+    "pros": ["Best writing & coding quality", "90% prompt caching savings", "No training on API data"],
+    "cons": ["No free API tier", "Most expensive output tokens among major APIs"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Haiku", "Sonnet", "caching"]
+  },
+  {
+    "slug": "deepseek-api",
+    "name": "DeepSeek API",
+    "tagline": "Open-weight frontier reasoning at rock-bottom token prices",
+    "category": "ai-apis",
+    "website": "https://platform.deepseek.com",
+    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "affiliateKey": "deepseek",
+    "hasFreeTier": false,
+    "freeTierScore": 6.5,
+    "creditCardRequired": true,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "No free tier — pay-as-you-go starting ~$0.25–$0.55 per 1M tokens with off-peak discounts",
+    "freeLimitsDetails": [
+      "Automatic context cache hits drop input costs by up to 90%",
+      "Strong reasoning and coding quality at a fraction of proprietary prices",
+      "OpenAI-compatible REST endpoint for 1-line migration"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Data residency & compliance restrictions for Western B2B",
+        "detail": "Direct DeepSeek API routes through PRC infrastructure—regulated US/EU companies typically host open DeepSeek weights on Fireworks, Together, or Bedrock instead."
+      },
+      {
+        "severity": "medium",
+        "title": "Occasional peak-hour latency spikes",
+        "detail": "Direct endpoints can slow down during global peak traffic windows."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 2,
+      "planName": "Pay-As-You-Go",
+      "summary": "~$0.40/1M blended tokens (even cheaper with cache hits & off-peak discounts)."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "M tokens / mo",
+      "freeIncludedUnits": 0,
+      "paidIncludedUnits": 0,
+      "overageUsdPerUnit": 0.4,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["High-volume batch reasoning", "Ultra-low-margin AI tools", "OpenAI SDK drop-in savings"],
+    "pros": ["Massive cost savings vs OpenAI/Claude", "Automatic disk prompt caching", "OpenAI SDK compatible"],
+    "cons": ["B2B data-residency concerns", "No permanent free tier"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["cache", "1M tokens", "deepseek"]
+  },
+  {
+    "slug": "groq",
+    "name": "Groq",
+    "tagline": "Blazing-fast LPU inference for Llama & Whisper with a free developer tier",
+    "category": "ai-apis",
+    "website": "https://groq.com",
+    "pricingUrl": "https://groq.com/pricing/",
+    "affiliateKey": "groq",
+    "hasFreeTier": true,
+    "freeTierScore": 8.9,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "Free API key (no card) with daily token/request quotas on Llama & Whisper models",
+    "freeLimitsDetails": [
+      "Free tier with no credit card for open-weight models (Llama, Qwen, Whisper)",
+      "300–1,000+ tokens/sec inference speed (ideal for voice & realtime UX)",
+      "Ultra-cheap paid Whisper audio transcription & Llama tokens"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Tight tokens-per-minute (TPM) cap on Free",
+        "detail": "Large prompts (>6k–12k tokens) instantly trigger 413/429 errors on the Free tier until you enable Developer billing."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 1,
+      "planName": "Developer Pay-As-You-Go",
+      "summary": "~$0.10–$0.65/1M tokens depending on model size; no monthly minimum."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "M tokens / mo",
+      "freeIncludedUnits": 4,
+      "paidIncludedUnits": 0,
+      "overageUsdPerUnit": 0.25,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Realtime voice agents", "Fast classification & extraction", "Free Whisper transcription"],
+    "pros": ["Fastest inference latency available", "Generous no-card free tier", "Super cheap open-model tokens"],
+    "cons": ["Open-weight models only (no Claude/GPT/Gemini)", "Tight Free TPM limits"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Free", "tokens", "Llama"]
+  },
+  {
+    "slug": "openrouter",
+    "name": "OpenRouter",
+    "tagline": "Unified API router to 200+ LLMs including zero-cost ':free' model endpoints",
+    "category": "ai-apis",
+    "website": "https://openrouter.ai",
+    "pricingUrl": "https://openrouter.ai/pricing",
+    "affiliateKey": "openrouter",
+    "hasFreeTier": true,
+    "freeTierScore": 8.7,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "50 free requests/day on ':free' models (1,000/day after $10 lifetime top-up)",
+    "freeLimitsDetails": [
+      "Access dozens of `:free` community/preview models with 1 API key",
+      "Automatic provider fallback and unified billing across OpenAI/Claude/Gemini/DeepSeek",
+      "Zero token markup (5.5% credit card top-up fee only)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "':free' endpoints often log prompts and have lower uptime",
+        "detail": "Free-routed models frequently opt into provider data collection and experience queue slowdowns—never rely on `:free` endpoints for paid customer SLA."
+      },
+      {
+        "severity": "low",
+        "title": "5.5% platform fee on credit purchases",
+        "detail": "Direct provider billing saves 5.5% once your monthly spend exceeds a few hundred dollars."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Prepaid Credits",
+      "summary": "Pass-through provider pricing + ~5.5% top-up fee; $10 deposit unlocks 1,000 free req/day."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 0,
+      "unitLabel": "M tokens / mo",
+      "freeIncludedUnits": 2,
+      "paidIncludedUnits": 0,
+      "overageUsdPerUnit": 0.5,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Multi-model fallback routing", "Testing 20+ LLMs with 1 key", "Automated low-cost side projects"],
+    "pros": ["One SDK for every LLM", "Built-in fallback routing", "Free `:free` endpoints for prototyping"],
+    "cons": ["5.5% credit purchase fee", "Extra network hop adds minor latency"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["5.5%", "free", "models"]
+  },
+  {
+    "slug": "make",
+    "name": "Make",
+    "tagline": "Visual workflow automation with 1,000 free ops/mo and 5x lower cost than Zapier",
+    "category": "automation",
+    "website": "https://www.make.com",
+    "pricingUrl": "https://www.make.com/en/pricing",
+    "affiliateKey": "make",
+    "hasFreeTier": true,
+    "freeTierScore": 8.6,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "1,000 operations/mo free, 2 active scenarios, 15-minute minimum interval",
+    "freeLimitsDetails": [
+      "1,000 operations/month completely free (10x Zapier's free tasks)",
+      "Multi-step branching, routers, HTTP webhooks, and JSON parsing on Free",
+      "Paid Core starts at just $9/mo for 10,000 operations"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Only 2 active scenarios allowed on Free",
+        "detail": "You can build complex multi-branch workflows, but activating a 3rd scenario forces the $9/mo Core upgrade."
+      },
+      {
+        "severity": "low",
+        "title": "Polling triggers consume 1 operation even when zero new items exist",
+        "detail": "Checking an RSS feed every 15 minutes burns ~2,880 ops/month—use webhooks instead of polling whenever possible."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 9,
+      "planName": "Core",
+      "summary": "$9/mo (annual) or $10.59/mo monthly includes 10,000 ops/mo and unlimited active scenarios."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 9,
+      "unitLabel": "k ops / mo",
+      "freeIncludedUnits": 1,
+      "paidIncludedUnits": 10,
+      "overageUsdPerUnit": 0.9,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["No-code AI content pipelines", "Agency & SMB automations", "Replacing expensive Zapier bills"],
+    "pros": ["10x more free ops than Zapier", "Visual branching & HTTP requests on Free", "Just $9/mo for 10k ops"],
+    "cons": ["2 active scenario cap on Free", "Polling burns operations silently"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["1,000", "10,000", "Core"]
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "tagline": "Fair-code workflow & AI agent orchestrator — $0/mo self-hosted on your VPS",
+    "category": "automation",
+    "website": "https://n8n.io",
+    "pricingUrl": "https://n8n.io/pricing/",
+    "affiliateKey": "n8n",
+    "hasFreeTier": true,
+    "freeTierScore": 9.5,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "Self-hosted Community Edition is $0 unlimited executions; Cloud starts at ~$24/mo",
+    "freeLimitsDetails": [
+      "Self-hosted Docker edition: UNLIMITED workflows and executions for $0 software fee",
+      "Native AI Agent, LangChain, MCP, and custom JS/Python code nodes",
+      "Cloud plans bill per workflow EXECUTION (not per step—huge savings on loops!)"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "n8n Cloud has no permanent free tier (14-day trial only)",
+        "detail": "To run n8n for free/cheap, self-host it on a $5/mo Hostinger/Railway VPS rather than paying €20–$24/mo for n8n Cloud."
+      },
+      {
+        "severity": "low",
+        "title": "Sustainable Use License restricts reselling n8n as a white-label SaaS",
+        "detail": "Internal business & client automation is allowed, but you cannot expose n8n directly as a hosted competitor."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 5,
+      "planName": "Self-Hosted VPS (or $24 Cloud)",
+      "summary": "~$5/mo on a VPS for unlimited runs; Managed Cloud starts at €20 (~$24)/mo for 2,500 executions."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 5,
+      "unitLabel": "k ops / mo",
+      "freeIncludedUnits": 500,
+      "paidIncludedUnits": 5000,
+      "overageUsdPerUnit": 0,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["99% AI-operated automation pipelines", "High-volume loops & scrapers", "Technical solo founders"],
+    "pros": ["Literally unlimited executions when self-hosted", "Native AI agent & code nodes", "Per-execution billing beats per-step"],
+    "cons": ["Cloud has no free tier", "Self-hosting requires basic Docker/VPS upkeep"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["executions", "Starter", "Community"]
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "tagline": "Largest SaaS integration directory with the steepest automation pricing cliff",
+    "category": "automation",
+    "website": "https://zapier.com",
+    "pricingUrl": "https://zapier.com/pricing",
+    "affiliateKey": "zapier",
+    "hasFreeTier": true,
+    "freeTierScore": 4.9,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "100 tasks/mo free, single-step Zaps only (no filters, webhooks, or multi-step)",
+    "freeLimitsDetails": [
+      "100 tasks per month on Free",
+      "7,000+ app integrations (broadest SaaS coverage)",
+      "2-step (Trigger -> 1 Action) Zaps only on Free"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Multi-step Zaps, Webhooks, and Filters completely locked on Free",
+        "detail": "Almost any real AI automation needs 3+ steps or webhooks, forcing you straight onto the $29.99/mo (monthly) Professional plan."
+      },
+      {
+        "severity": "high",
+        "title": "10x–20x costlier than Make & n8n at 20k–100k ops/mo",
+        "detail": "Running 50,000 tasks/mo on Zapier costs ~$399–$599/mo vs ~$50/mo on Make or $5/mo self-hosting n8n."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 20,
+      "planName": "Professional",
+      "summary": "$19.99/mo annual ($29.99 monthly) for only 750 tasks/mo; scales rapidly."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 30,
+      "unitLabel": "k ops / mo",
+      "freeIncludedUnits": 0.1,
+      "paidIncludedUnits": 0.75,
+      "overageUsdPerUnit": 9.5,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Non-technical teams needing obscure enterprise connectors"],
+    "pros": ["7,000+ app connectors", "Easiest UI for beginners"],
+    "cons": ["Free tier is severely crippled (2 steps, 100 tasks)", "Brutal cost cliff at scale"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["100 tasks", "750", "Professional"]
+  },
+  {
+    "slug": "pipedream",
+    "name": "Pipedream",
+    "tagline": "Developer-native serverless workflows mixing Node/Python code and 2,500+ APIs",
+    "category": "automation",
+    "website": "https://pipedream.com",
+    "pricingUrl": "https://pipedream.com/pricing",
+    "affiliateKey": "pipedream",
+    "hasFreeTier": true,
+    "freeTierScore": 7.8,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "100 daily credits (~3,000/mo), 3 active workflows, Node/Python steps included",
+    "freeLimitsDetails": [
+      "100 daily credits (~3,000 lightweight executions/month) free",
+      "Write custom Node.js or Python with npm/PyPI packages inline",
+      "Managed OAuth tokens for 2,500+ SaaS APIs"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "medium",
+        "title": "Long-running AI calls consume multiple credits per run",
+        "detail": "Credits scale with execution duration (per 30s chunk) and memory—slow LLM workflows burn credits faster than 1-to-1."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 29,
+      "planName": "Basic",
+      "summary": "$29/mo (annual) includes 2,000 credits/mo and 10 active workflows."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 29,
+      "unitLabel": "k ops / mo",
+      "freeIncludedUnits": 3,
+      "paidIncludedUnits": 5,
+      "overageUsdPerUnit": 2.5,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Developers connecting OAuth APIs quickly", "Scheduled Node/Python cron scripts"],
+    "pros": ["Managed OAuth saves hours", "Real Node/Python code steps", "No VPS to maintain"],
+    "cons": ["Only 3 active workflows on Free", "Basic paid tier jumps to $29/mo+"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["credits", "Basic", "workflows"]
+  },
+  {
+    "slug": "webflow",
+    "name": "Webflow",
+    "tagline": "Visual web design & CMS platform for marketing sites and programmatic landing pages",
+    "category": "automation",
+    "website": "https://webflow.com",
+    "pricingUrl": "https://webflow.com/pricing",
+    "affiliateKey": "webflow",
+    "hasFreeTier": true,
+    "freeTierScore": 6.6,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "2 static pages, 50 CMS items, 1 GB bandwidth on webflow.io subdomain",
+    "freeLimitsDetails": [
+      "Free Starter workspace for designing & staging",
+      "Up to 50 CMS collection items and 1 GB bandwidth",
+      "Best-in-class visual CSS editor & CMS API for non-coders"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "high",
+        "title": "Custom domain requires $14–$23/mo Site Plan",
+        "detail": "You cannot connect a custom domain on the Free plan, and programmatic CMS directories (>50 items) require the $23/mo CMS plan (capped at 2,000 items)."
+      },
+      {
+        "severity": "medium",
+        "title": "10 GB–50 GB bandwidth caps force expensive plan upgrades",
+        "detail": "High-traffic SEO sites can easily outgrow CMS bandwidth tiers unless proxied or moved to Next.js + Cloudflare Pages."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 23,
+      "planName": "CMS Site Plan",
+      "summary": "$23/mo (annual) for custom domain, 2,000 CMS items, and 50 GB bandwidth."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 23,
+      "unitLabel": "k ops / mo",
+      "freeIncludedUnits": 1,
+      "paidIncludedUnits": 50,
+      "overageUsdPerUnit": 0.4,
+      "forcesPaidForCommercial": true
+    },
+    "bestFor": ["Agency client marketing sites", "Designers launching SaaS landing pages without code"],
+    "pros": ["Unrivaled visual design control", "Clean semantic HTML & SEO controls", "Great CMS API"],
+    "cons": ["No custom domain on Free", "CMS item & bandwidth limits get expensive"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["Starter", "CMS", "$23", "50 CMS"]
+  },
+  {
+    "slug": "systeme-io",
+    "name": "Systeme.io",
+    "tagline": "All-in-one funnels, email marketing, and digital product checkout with a huge free tier",
+    "category": "automation",
+    "website": "https://systeme.io",
+    "pricingUrl": "https://systeme.io/pricing",
+    "affiliateKey": "systeme",
+    "hasFreeTier": true,
+    "freeTierScore": 9.2,
+    "creditCardRequired": false,
+    "commercialUseAllowed": true,
+    "freeLimitsSummary": "2,000 contacts, unlimited emails, 3 sales funnels, 1 custom domain — $0 forever",
+    "freeLimitsDetails": [
+      "Connect 1 custom domain completely free (rare among funnel builders)",
+      "2,000 email contacts with unlimited email sends per month",
+      "Sell digital products, courses, and subscriptions with 0% platform transaction fees"
+    ],
+    "hiddenCatches": [
+      {
+        "severity": "low",
+        "title": "Only 1 automation rule & 1 workflow on Free",
+        "detail": "Complex branching email automations require upgrading to the $27/mo Startup plan."
+      }
+    ],
+    "paidStartsAt": {
+      "monthlyUsd": 27,
+      "planName": "Startup",
+      "summary": "$27/mo unlocks 5,000 contacts, 10 funnels, 5 workflows, and 3 custom domains."
+    },
+    "formula": {
+      "basePaidMonthlyUsd": 27,
+      "unitLabel": "k ops / mo",
+      "freeIncludedUnits": 2,
+      "paidIncludedUnits": 25,
+      "overageUsdPerUnit": 0.5,
+      "forcesPaidForCommercial": false
+    },
+    "bestFor": ["Selling digital products & courses at $0", "Solo creator funnels replacing ClickFunnels + Mailchimp"],
+    "pros": ["Custom domain included on Free", "0% transaction fee on sales", "Replaces 4 separate SaaS bills"],
+    "cons": ["Templates look more functional than Webflow", "1 workflow cap on Free"],
+    "lastVerified": "2026-12-18",
+    "auditAnchors": ["2,000", "unlimited emails", "$27"]
+  }
+]

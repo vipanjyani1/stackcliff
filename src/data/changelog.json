@@ -1,0 +1,86 @@
+[
+  {
+    "id": "chg-2026-12-vercel-commercial",
+    "date": "2026-12-10",
+    "toolSlug": "vercel",
+    "toolName": "Vercel",
+    "category": "hosting",
+    "impact": "neutral",
+    "headline": "Hobby tier remains strictly non-commercial with 100 GB fast data transfer",
+    "summary": "Verified Vercel Hobby plan limits: commercial sites or SaaS products still require upgrading to Pro ($20/user/mo), making Cloudflare Pages a zero-cost alternative for static/edge commercial sites.",
+    "sourceUrl": "https://vercel.com/pricing",
+    "detectedBy": "manual-seed"
+  },
+  {
+    "id": "chg-2026-11-supabase-pause",
+    "date": "2026-11-22",
+    "toolSlug": "supabase",
+    "toolName": "Supabase",
+    "category": "databases",
+    "impact": "worse",
+    "headline": "Free Postgres projects continue pausing after 7 days of inactivity",
+    "summary": "Projects on Supabase's Free tier remain capped at 2 active projects and 500 MB database size, and automatically pause after 7 days without database activity.",
+    "sourceUrl": "https://supabase.com/pricing",
+    "detectedBy": "manual-seed"
+  },
+  {
+    "id": "chg-2026-10-planetscale-no-free",
+    "date": "2026-10-15",
+    "toolSlug": "planetscale",
+    "toolName": "PlanetScale",
+    "category": "databases",
+    "impact": "worse",
+    "headline": "No free Hobby tier — paid entry starts at $39/mo Scaler Pro",
+    "summary": "PlanetScale still does not offer a free tier after retiring its Hobby plan. Indie developers migrating off PlanetScale typically evaluate Neon, Turso, or Supabase.",
+    "sourceUrl": "https://planetscale.com/pricing",
+    "detectedBy": "manual-seed"
+  },
+  {
+    "id": "chg-2026-09-cloudflare-r2-zero-egress",
+    "date": "2026-09-28",
+    "toolSlug": "cloudflare-r2",
+    "toolName": "Cloudflare R2",
+    "category": "storage",
+    "impact": "better",
+    "headline": "Zero egress fees confirmed on 10 GB/mo Always Free storage tier",
+    "summary": "Cloudflare R2 maintains 10 GB storage, 1M Class A ops, and 10M Class B ops free every month with $0 egress fees—saving hundreds per month versus AWS S3 at scale.",
+    "sourceUrl": "https://developers.cloudflare.com/r2/pricing/",
+    "detectedBy": "manual-seed"
+  },
+  {
+    "id": "chg-2026-08-neon-free-projects",
+    "date": "2026-08-19",
+    "toolSlug": "neon",
+    "toolName": "Neon",
+    "category": "databases",
+    "impact": "better",
+    "headline": "Generous serverless Postgres free tier with scale-to-zero without hard deletion",
+    "summary": "Neon allows multiple free Postgres projects with 0.5 GB storage and generous compute hours per month, auto-suspending idle compute seamlessly without forcing manual un-pausing.",
+    "sourceUrl": "https://neon.tech/pricing",
+    "detectedBy": "manual-seed"
+  },
+  {
+    "id": "chg-2026-07-railway-trial",
+    "date": "2026-07-11",
+    "toolSlug": "railway",
+    "toolName": "Railway",
+    "category": "hosting",
+    "impact": "worse",
+    "headline": "One-time $5 trial credit instead of a permanent free container tier",
+    "summary": "Railway's free tier acts as a limited trial ($5 credit / 30 days) with limited ongoing allowance; continuous production workloads move onto the $5/mo Hobby plan plus usage.",
+    "sourceUrl": "https://railway.com/pricing",
+    "detectedBy": "manual-seed"
+  },
+  {
+    "id": "chg-2026-06-gemini-free-tier",
+    "date": "2026-06-04",
+    "toolSlug": "google-gemini-api",
+    "toolName": "Google Gemini API",
+    "category": "ai-apis",
+    "impact": "neutral",
+    "headline": "Free AI Studio tier stays free for prototyping — note data-logging difference",
+    "summary": "Gemini API offers a no-credit-card free tier for Flash/Pro models with strict RPM limits, while paid API usage opts out of prompt training for production apps.",
+    "sourceUrl": "https://ai.google.dev/pricing",
+    "detectedBy": "manual-seed"
+  }
+]

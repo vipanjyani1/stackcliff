@@ -43,11 +43,26 @@
       "overageUsdPerUnit": 0,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Static SEO sites", "Commercial micro-SaaS frontends", "High-traffic content tools"],
-    "pros": ["$0 bandwidth overage risk", "Commercial use allowed on Free", "Global edge CDN included"],
-    "cons": ["Non-Node runtime quirks for some libraries", "1 concurrent build on Free"],
+    "bestFor": [
+      "Static SEO sites",
+      "Commercial micro-SaaS frontends",
+      "High-traffic content tools"
+    ],
+    "pros": [
+      "$0 bandwidth overage risk",
+      "Commercial use allowed on Free",
+      "Global edge CDN included"
+    ],
+    "cons": [
+      "Non-Node runtime quirks for some libraries",
+      "1 concurrent build on Free"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["Unlimited", "500 builds", "25 MiB"]
+    "auditAnchors": [
+      "Unlimited",
+      "500 builds",
+      "25 MiB"
+    ]
   },
   {
     "slug": "vercel",
@@ -92,11 +107,28 @@
       "overageUsdPerUnit": 0.15,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["Next.js SaaS teams", "Funded startups prioritizing DX", "Personal portfolio demos"],
-    "pros": ["Unmatched Next.js integration", "Instant preview URLs", "Great analytics & firewall"],
-    "cons": ["No commercial apps on Free", "Per-seat $20/mo pricing adds up", "Expensive bandwidth overages"],
+    "bestFor": [
+      "Next.js SaaS teams",
+      "Funded startups prioritizing DX",
+      "Personal portfolio demos"
+    ],
+    "pros": [
+      "Unmatched Next.js integration",
+      "Instant preview URLs",
+      "Great analytics & firewall"
+    ],
+    "cons": [
+      "No commercial apps on Free",
+      "Per-seat $20/mo pricing adds up",
+      "Expensive bandwidth overages"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["Hobby", "$20", "100 GB", "non-commercial"]
+    "auditAnchors": [
+      "Hobby",
+      "$20",
+      "100 GB",
+      "non-commercial"
+    ]
   },
   {
     "slug": "netlify",
@@ -141,11 +173,26 @@
       "overageUsdPerUnit": 0.55,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Marketing sites with forms", "Small commercial static apps", "Astro & Hugo sites"],
-    "pros": ["Commercial use allowed on Free", "Built-in form handling", "Simple drag-and-drop deploys"],
-    "cons": ["Very expensive bandwidth overages", "Build minute caps on Free"],
+    "bestFor": [
+      "Marketing sites with forms",
+      "Small commercial static apps",
+      "Astro & Hugo sites"
+    ],
+    "pros": [
+      "Commercial use allowed on Free",
+      "Built-in form handling",
+      "Simple drag-and-drop deploys"
+    ],
+    "cons": [
+      "Very expensive bandwidth overages",
+      "Build minute caps on Free"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["100 GB", "300", "$19"]
+    "auditAnchors": [
+      "100 GB",
+      "300",
+      "$19"
+    ]
   },
   {
     "slug": "render",
@@ -190,11 +237,26 @@
       "overageUsdPerUnit": 0.1,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Python/Node APIs", "Always-on $7/mo Docker backends", "Simple Heroku migrations"],
-    "pros": ["Predictable $7/mo Starter containers", "Supports any Dockerfile", "Free static hosting"],
-    "cons": ["50-second cold starts on Free containers", "Free Postgres deleted after 30 days"],
+    "bestFor": [
+      "Python/Node APIs",
+      "Always-on $7/mo Docker backends",
+      "Simple Heroku migrations"
+    ],
+    "pros": [
+      "Predictable $7/mo Starter containers",
+      "Supports any Dockerfile",
+      "Free static hosting"
+    ],
+    "cons": [
+      "50-second cold starts on Free containers",
+      "Free Postgres deleted after 30 days"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["750", "15 minutes", "$7"]
+    "auditAnchors": [
+      "750",
+      "15 minutes",
+      "$7"
+    ]
   },
   {
     "slug": "railway",
@@ -239,11 +301,26 @@
       "overageUsdPerUnit": 0.1,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Self-hosting n8n & AI agents", "Full-stack monorepos", "Side projects under $10/mo"],
-    "pros": ["Incredible deploy DX", "One-click self-hosted templates", "True pay-per-use scaling"],
-    "cons": ["Free tier is effectively a 30-day trial", "Usage costs can surprise if memory leaks"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["Trial", "Hobby", "$5"]
+    "bestFor": [
+      "Self-hosting n8n & AI agents",
+      "Full-stack monorepos",
+      "Side projects under $10/mo"
+    ],
+    "pros": [
+      "Incredible deploy DX",
+      "One-click self-hosted templates",
+      "True pay-per-use scaling"
+    ],
+    "cons": [
+      "Free tier is effectively a 30-day trial",
+      "Usage costs can surprise if memory leaks"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "Trial",
+      "Hobby",
+      "$5"
+    ]
   },
   {
     "slug": "cloudways",
@@ -288,11 +365,26 @@
       "overageUsdPerUnit": 0.01,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["Hosting 10+ niche sites on one server", "WordPress & PHP/Laravel apps", "Predictable 1 TB bandwidth"],
-    "pros": ["1 TB bandwidth for $14/mo beats serverless overages", "Host unlimited sites per server", "24/7 managed ops"],
-    "cons": ["No permanent free tier", "Higher entry cost than raw VPS"],
+    "bestFor": [
+      "Hosting 10+ niche sites on one server",
+      "WordPress & PHP/Laravel apps",
+      "Predictable 1 TB bandwidth"
+    ],
+    "pros": [
+      "1 TB bandwidth for $14/mo beats serverless overages",
+      "Host unlimited sites per server",
+      "24/7 managed ops"
+    ],
+    "cons": [
+      "No permanent free tier",
+      "Higher entry cost than raw VPS"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["3-day", "$14", "1TB"]
+    "auditAnchors": [
+      "3-day",
+      "$14",
+      "1TB"
+    ]
   },
   {
     "slug": "hostinger",
@@ -303,7 +395,7 @@
     "pricingUrl": "https://www.hostinger.com/pricing",
     "affiliateKey": "hostinger",
     "hasFreeTier": false,
-    "freeTierScore": 4.0,
+    "freeTierScore": 4,
     "creditCardRequired": true,
     "commercialUseAllowed": true,
     "freeLimitsSummary": "No free tier — paid shared & KVM VPS plans start around $2.99–$4.99/mo",
@@ -332,11 +424,26 @@
       "overageUsdPerUnit": 0,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["Self-hosting Coolify + n8n cheaply", "High-bandwidth content sites", "Budget indie portfolios"],
-    "pros": ["Massive 4 TB bandwidth allowance", "Dirt-cheap KVM VPS specs", "Great for Coolify self-hosting"],
-    "cons": ["No free tier", "Multi-year lock-in for lowest rate"],
+    "bestFor": [
+      "Self-hosting Coolify + n8n cheaply",
+      "High-bandwidth content sites",
+      "Budget indie portfolios"
+    ],
+    "pros": [
+      "Massive 4 TB bandwidth allowance",
+      "Dirt-cheap KVM VPS specs",
+      "Great for Coolify self-hosting"
+    ],
+    "cons": [
+      "No free tier",
+      "Multi-year lock-in for lowest rate"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["KVM", "bandwidth", "renewal"]
+    "auditAnchors": [
+      "KVM",
+      "bandwidth",
+      "renewal"
+    ]
   },
   {
     "slug": "supabase",
@@ -382,11 +489,27 @@
       "overageUsdPerUnit": 0.125,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["All-in-one SaaS MVPs", "Apps needing Auth + Postgres + Realtime", "Rapid AI prototyping"],
-    "pros": ["Postgres + Auth + Storage in one", "50k free MAU is huge", "Open-source & self-hostable"],
-    "cons": ["7-day idle pause breaks low-traffic apps", "$25/mo minimum jump", "Only 2 free projects"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["500 MB", "7 days", "$25"]
+    "bestFor": [
+      "All-in-one SaaS MVPs",
+      "Apps needing Auth + Postgres + Realtime",
+      "Rapid AI prototyping"
+    ],
+    "pros": [
+      "Postgres + Auth + Storage in one",
+      "50k free MAU is huge",
+      "Open-source & self-hostable"
+    ],
+    "cons": [
+      "7-day idle pause breaks low-traffic apps",
+      "$25/mo minimum jump",
+      "Only 2 free projects"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "500 MB",
+      "7 days",
+      "$25"
+    ]
   },
   {
     "slug": "neon",
@@ -431,11 +554,26 @@
       "overageUsdPerUnit": 0.35,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Side projects with sporadic traffic", "Next.js/Vercel Postgres apps", "CI/CD database branching"],
-    "pros": ["No manual 7-day unpause annoyance", "Instant copy-on-write DB branches", "Generous multi-project free tier"],
-    "cons": ["Compute-hour billing can be confusing", "Brief cold-start on first wake"],
+    "bestFor": [
+      "Side projects with sporadic traffic",
+      "Next.js/Vercel Postgres apps",
+      "CI/CD database branching"
+    ],
+    "pros": [
+      "No manual 7-day unpause annoyance",
+      "Instant copy-on-write DB branches",
+      "Generous multi-project free tier"
+    ],
+    "cons": [
+      "Compute-hour billing can be confusing",
+      "Brief cold-start on first wake"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["0.5 GB", "Launch", "$19"]
+    "auditAnchors": [
+      "0.5 GB",
+      "Launch",
+      "$19"
+    ]
   },
   {
     "slug": "turso",
@@ -480,11 +618,26 @@
       "overageUsdPerUnit": 0.75,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Read-heavy directories & SEO apps", "Database-per-tenant SaaS", "Ultra-low-cost edge apps"],
-    "pros": ["Huge 5 GB free storage", "Entry paid tier is only $5/mo", "Microsecond embedded replicas"],
-    "cons": ["Unindexed queries burn row-read quotas", "Not Postgres"],
+    "bestFor": [
+      "Read-heavy directories & SEO apps",
+      "Database-per-tenant SaaS",
+      "Ultra-low-cost edge apps"
+    ],
+    "pros": [
+      "Huge 5 GB free storage",
+      "Entry paid tier is only $5/mo",
+      "Microsecond embedded replicas"
+    ],
+    "cons": [
+      "Unindexed queries burn row-read quotas",
+      "Not Postgres"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["5 GB", "500", "Developer"]
+    "auditAnchors": [
+      "5 GB",
+      "500",
+      "Developer"
+    ]
   },
   {
     "slug": "mongodb-atlas",
@@ -529,11 +682,26 @@
       "overageUsdPerUnit": 0.25,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Unstructured JSON & scraping pipelines", "Node.js document apps", "Quick RAG prototypes"],
-    "pros": ["Generous 60-day idle window", "Flexible schema for scraped data", "Built-in vector search"],
-    "cons": ["Dedicated cluster pricing gets pricey fast", "512 MB free cap"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["512 MB", "M0", "Dedicated"]
+    "bestFor": [
+      "Unstructured JSON & scraping pipelines",
+      "Node.js document apps",
+      "Quick RAG prototypes"
+    ],
+    "pros": [
+      "Generous 60-day idle window",
+      "Flexible schema for scraped data",
+      "Built-in vector search"
+    ],
+    "cons": [
+      "Dedicated cluster pricing gets pricey fast",
+      "512 MB free cap"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "512 MB",
+      "M0",
+      "Dedicated"
+    ]
   },
   {
     "slug": "upstash-redis",
@@ -573,11 +741,26 @@
       "overageUsdPerUnit": 8,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["API rate limiting", "Serverless page caching", "Edge session stores"],
-    "pros": ["Works natively in Edge runtimes", "Zero idle compute waste", "Clean $10/mo Fixed tier"],
-    "cons": ["Expensive per GB vs Postgres", "Avoid polling queues on pay-per-command"],
+    "bestFor": [
+      "API rate limiting",
+      "Serverless page caching",
+      "Edge session stores"
+    ],
+    "pros": [
+      "Works natively in Edge runtimes",
+      "Zero idle compute waste",
+      "Clean $10/mo Fixed tier"
+    ],
+    "cons": [
+      "Expensive per GB vs Postgres",
+      "Avoid polling queues on pay-per-command"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["500,000", "256 MB", "$0.20"]
+    "auditAnchors": [
+      "500,000",
+      "256 MB",
+      "$0.20"
+    ]
   },
   {
     "slug": "planetscale",
@@ -588,7 +771,7 @@
     "pricingUrl": "https://planetscale.com/pricing",
     "affiliateKey": "planetscale",
     "hasFreeTier": false,
-    "freeTierScore": 1.0,
+    "freeTierScore": 1,
     "creditCardRequired": true,
     "commercialUseAllowed": true,
     "freeLimitsSummary": "NO FREE TIER — Hobby tier was permanently discontinued",
@@ -617,11 +800,26 @@
       "overageUsdPerUnit": 1.5,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["Revenue-generating scaleups", "High-throughput MySQL workloads", "Zero-downtime migrations"],
-    "pros": ["Rock-solid Vitess reliability", "Unlimited row reads on Scaler Pro", "Great branching DX"],
-    "cons": ["No free tier at all", "$39/mo floor is steep for MVPs"],
+    "bestFor": [
+      "Revenue-generating scaleups",
+      "High-throughput MySQL workloads",
+      "Zero-downtime migrations"
+    ],
+    "pros": [
+      "Rock-solid Vitess reliability",
+      "Unlimited row reads on Scaler Pro",
+      "Great branching DX"
+    ],
+    "cons": [
+      "No free tier at all",
+      "$39/mo floor is steep for MVPs"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["Scaler Pro", "$39", "Pricing"]
+    "auditAnchors": [
+      "Scaler Pro",
+      "$39",
+      "Pricing"
+    ]
   },
   {
     "slug": "firebase-firestore",
@@ -666,11 +864,27 @@
       "overageUsdPerUnit": 0.18,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Mobile + web realtime apps", "Solo prototypes needing 1 GB free", "Google Cloud ecosystems"],
-    "pros": ["1 GB free without credit card", "Never auto-pauses on inactivity", "Instant realtime listeners"],
-    "cons": ["No hard kill-switch on Blaze bills", "NoSQL joins are awkward"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["50K", "20K", "Spark", "Blaze"]
+    "bestFor": [
+      "Mobile + web realtime apps",
+      "Solo prototypes needing 1 GB free",
+      "Google Cloud ecosystems"
+    ],
+    "pros": [
+      "1 GB free without credit card",
+      "Never auto-pauses on inactivity",
+      "Instant realtime listeners"
+    ],
+    "cons": [
+      "No hard kill-switch on Blaze bills",
+      "NoSQL joins are awkward"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "50K",
+      "20K",
+      "Spark",
+      "Blaze"
+    ]
   },
   {
     "slug": "clerk",
@@ -715,11 +929,26 @@
       "overageUsdPerUnit": 20,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Next.js SaaS MVPs", "B2B apps with <10k high-ARPU users", "Fastest auth setup"],
-    "pros": ["Ship auth in 10 minutes", "Best prebuilt UI components", "10k free MAU is generous for B2B"],
-    "cons": ["Expensive for consumer apps at 50k–100k+ MAU", "Vendor lock-in on user sessions"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["10,000", "$25", "$0.02"]
+    "bestFor": [
+      "Next.js SaaS MVPs",
+      "B2B apps with <10k high-ARPU users",
+      "Fastest auth setup"
+    ],
+    "pros": [
+      "Ship auth in 10 minutes",
+      "Best prebuilt UI components",
+      "10k free MAU is generous for B2B"
+    ],
+    "cons": [
+      "Expensive for consumer apps at 50k–100k+ MAU",
+      "Vendor lock-in on user sessions"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "10,000",
+      "$25",
+      "$0.02"
+    ]
   },
   {
     "slug": "supabase-auth",
@@ -730,7 +959,7 @@
     "pricingUrl": "https://supabase.com/pricing",
     "affiliateKey": "supabase",
     "hasFreeTier": true,
-    "freeTierScore": 9.0,
+    "freeTierScore": 9,
     "creditCardRequired": false,
     "commercialUseAllowed": true,
     "freeLimitsSummary": "50,000 Monthly Active Users free, social OAuth, Postgres RLS integration",
@@ -764,11 +993,26 @@
       "overageUsdPerUnit": 3.25,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Consumer apps expecting high MAU", "Teams already on Supabase Postgres", "Cost-sensitive scaling"],
-    "pros": ["50k free MAU, 100k on $25 Pro", "6x cheaper than Clerk at 100k+ MAU", "Data stays in your Postgres DB"],
-    "cons": ["Must configure custom SMTP immediately", "No drop-in UI as polished as Clerk"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["50,000", "100,000", "$0.00325"]
+    "bestFor": [
+      "Consumer apps expecting high MAU",
+      "Teams already on Supabase Postgres",
+      "Cost-sensitive scaling"
+    ],
+    "pros": [
+      "50k free MAU, 100k on $25 Pro",
+      "6x cheaper than Clerk at 100k+ MAU",
+      "Data stays in your Postgres DB"
+    ],
+    "cons": [
+      "Must configure custom SMTP immediately",
+      "No drop-in UI as polished as Clerk"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "50,000",
+      "100,000",
+      "$0.00325"
+    ]
   },
   {
     "slug": "auth0",
@@ -813,11 +1057,24 @@
       "overageUsdPerUnit": 35,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Enterprise compliance checklists", "Large teams needing Okta/SAML"],
-    "pros": ["25k free B2C MAU", "Battle-tested security & compliance"],
-    "cons": ["Notorious pricing cliff once you outgrow Free", "Complex legacy dashboard"],
+    "bestFor": [
+      "Enterprise compliance checklists",
+      "Large teams needing Okta/SAML"
+    ],
+    "pros": [
+      "25k free B2C MAU",
+      "Battle-tested security & compliance"
+    ],
+    "cons": [
+      "Notorious pricing cliff once you outgrow Free",
+      "Complex legacy dashboard"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["25,000", "Essentials", "$35"]
+    "auditAnchors": [
+      "25,000",
+      "Essentials",
+      "$35"
+    ]
   },
   {
     "slug": "better-auth",
@@ -828,7 +1085,7 @@
     "pricingUrl": "https://www.better-auth.com",
     "affiliateKey": "better-auth",
     "hasFreeTier": true,
-    "freeTierScore": 10.0,
+    "freeTierScore": 10,
     "creditCardRequired": false,
     "commercialUseAllowed": true,
     "freeLimitsSummary": "MIT Open Source — Unlimited MAU, Organizations, 2FA, and Passkeys for $0",
@@ -857,11 +1114,25 @@
       "overageUsdPerUnit": 0,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Zero-cliff indie SaaS", "High-MAU consumer apps", "Teams owning their user table"],
-    "pros": ["Literally $0 at 1M+ users", "No vendor lock-in", "Built-in plugins for Orgs, 2FA, Stripe"],
-    "cons": ["You host and maintain auth routes", "Slightly more initial setup than Clerk"],
+    "bestFor": [
+      "Zero-cliff indie SaaS",
+      "High-MAU consumer apps",
+      "Teams owning their user table"
+    ],
+    "pros": [
+      "Literally $0 at 1M+ users",
+      "No vendor lock-in",
+      "Built-in plugins for Orgs, 2FA, Stripe"
+    ],
+    "cons": [
+      "You host and maintain auth routes",
+      "Slightly more initial setup than Clerk"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["Open Source", "TypeScript"]
+    "auditAnchors": [
+      "Open Source",
+      "TypeScript"
+    ]
   },
   {
     "slug": "firebase-auth",
@@ -901,11 +1172,25 @@
       "overageUsdPerUnit": 5.5,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Mobile apps (iOS/Android)", "Consumer apps scaling past 20k MAU"],
-    "pros": ["50k free MAU forever", "Affordable scaling past 50k", "Rock-solid Google uptime"],
-    "cons": ["SMS OTP abuse risk", "Tied closely to Firebase SDK patterns"],
+    "bestFor": [
+      "Mobile apps (iOS/Android)",
+      "Consumer apps scaling past 20k MAU"
+    ],
+    "pros": [
+      "50k free MAU forever",
+      "Affordable scaling past 50k",
+      "Rock-solid Google uptime"
+    ],
+    "cons": [
+      "SMS OTP abuse risk",
+      "Tied closely to Firebase SDK patterns"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["50,000", "Identity Platform", "SMS"]
+    "auditAnchors": [
+      "50,000",
+      "Identity Platform",
+      "SMS"
+    ]
   },
   {
     "slug": "resend",
@@ -950,11 +1235,27 @@
       "overageUsdPerUnit": 0.9,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Modern TypeScript/Next.js SaaS", "Auth & receipt emails", "Clean React Email templates"],
-    "pros": ["Gorgeous DX & docs", "No credit card needed", "Fast deliverability setup"],
-    "cons": ["100/day cap breaks launch spikes", "$20/mo floor vs $0.10/1k on SES"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["3,000", "100", "$20", "50,000"]
+    "bestFor": [
+      "Modern TypeScript/Next.js SaaS",
+      "Auth & receipt emails",
+      "Clean React Email templates"
+    ],
+    "pros": [
+      "Gorgeous DX & docs",
+      "No credit card needed",
+      "Fast deliverability setup"
+    ],
+    "cons": [
+      "100/day cap breaks launch spikes",
+      "$20/mo floor vs $0.10/1k on SES"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "3,000",
+      "100",
+      "$20",
+      "50,000"
+    ]
   },
   {
     "slug": "amazon-ses",
@@ -999,11 +1300,26 @@
       "overageUsdPerUnit": 0.1,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["High-volume newsletters & digests", "Cost-obsessed indie hackers", "Custom SMTP for Supabase/Better Auth"],
-    "pros": ["Unbeatable $0.10 per 1k pricing", "Zero monthly base fee", "Rock-solid AWS reliability"],
-    "cons": ["Annoying sandbox approval step", "Zero UI or built-in log viewer"],
+    "bestFor": [
+      "High-volume newsletters & digests",
+      "Cost-obsessed indie hackers",
+      "Custom SMTP for Supabase/Better Auth"
+    ],
+    "pros": [
+      "Unbeatable $0.10 per 1k pricing",
+      "Zero monthly base fee",
+      "Rock-solid AWS reliability"
+    ],
+    "cons": [
+      "Annoying sandbox approval step",
+      "Zero UI or built-in log viewer"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["$0.10", "3,000", "1,000"]
+    "auditAnchors": [
+      "$0.10",
+      "3,000",
+      "1,000"
+    ]
   },
   {
     "slug": "brevo",
@@ -1048,11 +1364,26 @@
       "overageUsdPerUnit": 0.65,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Bootstrapped newsletters with big lists", "SMTP + marketing in one account", "Early SaaS"],
-    "pros": ["3x Resend's daily free cap (300/day)", "Doesn't punish large contact lists", "Low $9/mo Starter tier"],
-    "cons": ["Branding watermark on Free", "UI feels heavier than Resend"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["300", "$9", "Starter"]
+    "bestFor": [
+      "Bootstrapped newsletters with big lists",
+      "SMTP + marketing in one account",
+      "Early SaaS"
+    ],
+    "pros": [
+      "3x Resend's daily free cap (300/day)",
+      "Doesn't punish large contact lists",
+      "Low $9/mo Starter tier"
+    ],
+    "cons": [
+      "Branding watermark on Free",
+      "UI feels heavier than Resend"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "300",
+      "$9",
+      "Starter"
+    ]
   },
   {
     "slug": "postmark",
@@ -1092,11 +1423,25 @@
       "overageUsdPerUnit": 1.8,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["Password resets & billing receipts", "Revenue SaaS where inbox placement is critical"],
-    "pros": ["Best deliverability in the industry", "45-day full message logs", "Strict spam policing keeps IPs clean"],
-    "cons": ["Tiny 100/mo free tier", "Expensive for bulk marketing"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["100", "$15", "10,000"]
+    "bestFor": [
+      "Password resets & billing receipts",
+      "Revenue SaaS where inbox placement is critical"
+    ],
+    "pros": [
+      "Best deliverability in the industry",
+      "45-day full message logs",
+      "Strict spam policing keeps IPs clean"
+    ],
+    "cons": [
+      "Tiny 100/mo free tier",
+      "Expensive for bulk marketing"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "100",
+      "$15",
+      "10,000"
+    ]
   },
   {
     "slug": "mailgun",
@@ -1136,11 +1481,24 @@
       "overageUsdPerUnit": 1.2,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Inbound email parsing apps", "Legacy SaaS integrations"],
-    "pros": ["Mature inbound email webhooks", "100/day free without card"],
-    "cons": ["Shorter logs & older DX vs Resend", "Pricier than SES & Brevo"],
+    "bestFor": [
+      "Inbound email parsing apps",
+      "Legacy SaaS integrations"
+    ],
+    "pros": [
+      "Mature inbound email webhooks",
+      "100/day free without card"
+    ],
+    "cons": [
+      "Shorter logs & older DX vs Resend",
+      "Pricier than SES & Brevo"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["100", "$15", "$35"]
+    "auditAnchors": [
+      "100",
+      "$15",
+      "$35"
+    ]
   },
   {
     "slug": "kit",
@@ -1185,11 +1543,26 @@
       "overageUsdPerUnit": 1.5,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Automated niche newsletters", "Digital product & info creators", "Monetizing via Sponsor Network"],
-    "pros": ["Massive 10,000 free subscriber ceiling", "Built-in cross-promotion growth network", "Great deliverability"],
-    "cons": ["Visual automations paywalled", "Gets pricey for large unmonetized lists"],
+    "bestFor": [
+      "Automated niche newsletters",
+      "Digital product & info creators",
+      "Monetizing via Sponsor Network"
+    ],
+    "pros": [
+      "Massive 10,000 free subscriber ceiling",
+      "Built-in cross-promotion growth network",
+      "Great deliverability"
+    ],
+    "cons": [
+      "Visual automations paywalled",
+      "Gets pricey for large unmonetized lists"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["10,000", "Newsletter", "Creator"]
+    "auditAnchors": [
+      "10,000",
+      "Newsletter",
+      "Creator"
+    ]
   },
   {
     "slug": "cloudflare-r2",
@@ -1229,11 +1602,26 @@
       "overageUsdPerUnit": 0.015,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["User-uploaded images & videos", "AI-generated media hosting", "Replacing pricey AWS S3 buckets"],
-    "pros": ["$0 egress saves 80–95% vs AWS S3", "Drop-in S3 SDK compatible", "Generous 10 GB Always Free"],
-    "cons": ["Credit card required to enable", "Fewer enterprise lifecycle features than S3"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["10 GB", "$0.015", "egress"]
+    "bestFor": [
+      "User-uploaded images & videos",
+      "AI-generated media hosting",
+      "Replacing pricey AWS S3 buckets"
+    ],
+    "pros": [
+      "$0 egress saves 80–95% vs AWS S3",
+      "Drop-in S3 SDK compatible",
+      "Generous 10 GB Always Free"
+    ],
+    "cons": [
+      "Credit card required to enable",
+      "Fewer enterprise lifecycle features than S3"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "10 GB",
+      "$0.015",
+      "egress"
+    ]
   },
   {
     "slug": "backblaze-b2",
@@ -1273,11 +1661,26 @@
       "overageUsdPerUnit": 0.006,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Large backups & archives", "Video/audio storage at TB scale", "No-credit-card 10 GB prototypes"],
-    "pros": ["Cheapest storage at $6/TB", "No credit card for first 10 GB", "Free egress via Cloudflare"],
-    "cons": ["1 GB/day download cap without card", "Slightly slower global edge without CDN"],
+    "bestFor": [
+      "Large backups & archives",
+      "Video/audio storage at TB scale",
+      "No-credit-card 10 GB prototypes"
+    ],
+    "pros": [
+      "Cheapest storage at $6/TB",
+      "No credit card for first 10 GB",
+      "Free egress via Cloudflare"
+    ],
+    "cons": [
+      "1 GB/day download cap without card",
+      "Slightly slower global edge without CDN"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["10 GB", "$6", "3x"]
+    "auditAnchors": [
+      "10 GB",
+      "$6",
+      "3x"
+    ]
   },
   {
     "slug": "aws-s3",
@@ -1322,11 +1725,25 @@
       "overageUsdPerUnit": 0.113,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Enterprise AWS workloads", "Compliance & deep Glacier archiving"],
-    "pros": ["Universal industry standard", "Every tool supports S3 natively"],
-    "cons": ["Expensive $0.09/GB egress trap", "Free tier expires after 12 months", "Complex IAM setup"],
+    "bestFor": [
+      "Enterprise AWS workloads",
+      "Compliance & deep Glacier archiving"
+    ],
+    "pros": [
+      "Universal industry standard",
+      "Every tool supports S3 natively"
+    ],
+    "cons": [
+      "Expensive $0.09/GB egress trap",
+      "Free tier expires after 12 months",
+      "Complex IAM setup"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["5 GB", "$0.023", "$0.09"]
+    "auditAnchors": [
+      "5 GB",
+      "$0.023",
+      "$0.09"
+    ]
   },
   {
     "slug": "supabase-storage",
@@ -1366,11 +1783,23 @@
       "overageUsdPerUnit": 0.09,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Avatars & small user documents inside Supabase apps"],
-    "pros": ["SQL-based Row Level Security on files", "Zero extra credentials if using Supabase"],
-    "cons": ["Tiny 1 GB storage & 5 GB egress on Free", "$0.09/GB egress overages"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["1 GB", "100 GB", "$25"]
+    "bestFor": [
+      "Avatars & small user documents inside Supabase apps"
+    ],
+    "pros": [
+      "SQL-based Row Level Security on files",
+      "Zero extra credentials if using Supabase"
+    ],
+    "cons": [
+      "Tiny 1 GB storage & 5 GB egress on Free",
+      "$0.09/GB egress overages"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "1 GB",
+      "100 GB",
+      "$25"
+    ]
   },
   {
     "slug": "uploadthing",
@@ -1381,7 +1810,7 @@
     "pricingUrl": "https://uploadthing.com/pricing",
     "affiliateKey": "uploadthing",
     "hasFreeTier": true,
-    "freeTierScore": 8.0,
+    "freeTierScore": 8,
     "creditCardRequired": false,
     "commercialUseAllowed": true,
     "freeLimitsSummary": "2 GB storage, unlimited uploads/apps, built-in React/Next.js dropzones",
@@ -1410,11 +1839,24 @@
       "overageUsdPerUnit": 0.08,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Next.js SaaS needing fast type-safe uploads", "Small user file workflows"],
-    "pros": ["Ship uploads in 15 minutes", "Affordable $10/mo 100 GB step-up", "No AWS IAM headaches"],
-    "cons": ["Less flexible than raw S3/R2 for multi-TB video"],
+    "bestFor": [
+      "Next.js SaaS needing fast type-safe uploads",
+      "Small user file workflows"
+    ],
+    "pros": [
+      "Ship uploads in 15 minutes",
+      "Affordable $10/mo 100 GB step-up",
+      "No AWS IAM headaches"
+    ],
+    "cons": [
+      "Less flexible than raw S3/R2 for multi-TB video"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["2 GB", "$10", "100 GB"]
+    "auditAnchors": [
+      "2 GB",
+      "$10",
+      "100 GB"
+    ]
   },
   {
     "slug": "google-gemini-api",
@@ -1459,11 +1901,26 @@
       "overageUsdPerUnit": 0.35,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Automated scraping/extraction agents", "Long-context PDF/video workflows", "Zero-cost AI prototypes"],
-    "pros": ["Real free API tier with no card", "Cheapest high-speed multimodal models", "Massive context window"],
-    "cons": ["Free tier logs prompts for product improvement", "Strict free RPM limits"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["Free tier", "Flash", "tokens"]
+    "bestFor": [
+      "Automated scraping/extraction agents",
+      "Long-context PDF/video workflows",
+      "Zero-cost AI prototypes"
+    ],
+    "pros": [
+      "Real free API tier with no card",
+      "Cheapest high-speed multimodal models",
+      "Massive context window"
+    ],
+    "cons": [
+      "Free tier logs prompts for product improvement",
+      "Strict free RPM limits"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "Free tier",
+      "Flash",
+      "tokens"
+    ]
   },
   {
     "slug": "openai-api",
@@ -1508,11 +1965,26 @@
       "overageUsdPerUnit": 0.6,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["Structured JSON outputs", "Broadest third-party SDK support", "Batch processing jobs"],
-    "pros": ["Ubiquitous SDK compatibility", "Strong structured outputs & caching", "50% Batch API discount"],
-    "cons": ["No free API tier", "Tier-based rate limits until you spend $50+"],
+    "bestFor": [
+      "Structured JSON outputs",
+      "Broadest third-party SDK support",
+      "Batch processing jobs"
+    ],
+    "pros": [
+      "Ubiquitous SDK compatibility",
+      "Strong structured outputs & caching",
+      "50% Batch API discount"
+    ],
+    "cons": [
+      "No free API tier",
+      "Tier-based rate limits until you spend $50+"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["pricing", "Batch", "tokens"]
+    "auditAnchors": [
+      "pricing",
+      "Batch",
+      "tokens"
+    ]
   },
   {
     "slug": "anthropic-claude-api",
@@ -1523,7 +1995,7 @@
     "pricingUrl": "https://www.anthropic.com/pricing#api",
     "affiliateKey": "anthropic",
     "hasFreeTier": false,
-    "freeTierScore": 4.0,
+    "freeTierScore": 4,
     "creditCardRequired": true,
     "commercialUseAllowed": true,
     "freeLimitsSummary": "No ongoing free API tier — prepaid $5 credit; Haiku ~$1.20/1M, Sonnet ~$6/1M blended",
@@ -1552,11 +2024,26 @@
       "overageUsdPerUnit": 2.2,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["Code generation agents", "Nuanced human-like copywriting", "Complex agent tool calling"],
-    "pros": ["Best writing & coding quality", "90% prompt caching savings", "No training on API data"],
-    "cons": ["No free API tier", "Most expensive output tokens among major APIs"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["Haiku", "Sonnet", "caching"]
+    "bestFor": [
+      "Code generation agents",
+      "Nuanced human-like copywriting",
+      "Complex agent tool calling"
+    ],
+    "pros": [
+      "Best writing & coding quality",
+      "90% prompt caching savings",
+      "No training on API data"
+    ],
+    "cons": [
+      "No free API tier",
+      "Most expensive output tokens among major APIs"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "Haiku",
+      "Sonnet",
+      "caching"
+    ]
   },
   {
     "slug": "deepseek-api",
@@ -1601,11 +2088,26 @@
       "overageUsdPerUnit": 0.4,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["High-volume batch reasoning", "Ultra-low-margin AI tools", "OpenAI SDK drop-in savings"],
-    "pros": ["Massive cost savings vs OpenAI/Claude", "Automatic disk prompt caching", "OpenAI SDK compatible"],
-    "cons": ["B2B data-residency concerns", "No permanent free tier"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["cache", "1M tokens", "deepseek"]
+    "bestFor": [
+      "High-volume batch reasoning",
+      "Ultra-low-margin AI tools",
+      "OpenAI SDK drop-in savings"
+    ],
+    "pros": [
+      "Massive cost savings vs OpenAI/Claude",
+      "Automatic disk prompt caching",
+      "OpenAI SDK compatible"
+    ],
+    "cons": [
+      "B2B data-residency concerns",
+      "No permanent free tier"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "cache",
+      "1M tokens",
+      "deepseek"
+    ]
   },
   {
     "slug": "groq",
@@ -1645,11 +2147,26 @@
       "overageUsdPerUnit": 0.25,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Realtime voice agents", "Fast classification & extraction", "Free Whisper transcription"],
-    "pros": ["Fastest inference latency available", "Generous no-card free tier", "Super cheap open-model tokens"],
-    "cons": ["Open-weight models only (no Claude/GPT/Gemini)", "Tight Free TPM limits"],
+    "bestFor": [
+      "Realtime voice agents",
+      "Fast classification & extraction",
+      "Free Whisper transcription"
+    ],
+    "pros": [
+      "Fastest inference latency available",
+      "Generous no-card free tier",
+      "Super cheap open-model tokens"
+    ],
+    "cons": [
+      "Open-weight models only (no Claude/GPT/Gemini)",
+      "Tight Free TPM limits"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["Free", "tokens", "Llama"]
+    "auditAnchors": [
+      "Free",
+      "tokens",
+      "Llama"
+    ]
   },
   {
     "slug": "openrouter",
@@ -1694,11 +2211,26 @@
       "overageUsdPerUnit": 0.5,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Multi-model fallback routing", "Testing 20+ LLMs with 1 key", "Automated low-cost side projects"],
-    "pros": ["One SDK for every LLM", "Built-in fallback routing", "Free `:free` endpoints for prototyping"],
-    "cons": ["5.5% credit purchase fee", "Extra network hop adds minor latency"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["5.5%", "free", "models"]
+    "bestFor": [
+      "Multi-model fallback routing",
+      "Testing 20+ LLMs with 1 key",
+      "Automated low-cost side projects"
+    ],
+    "pros": [
+      "One SDK for every LLM",
+      "Built-in fallback routing",
+      "Free `:free` endpoints for prototyping"
+    ],
+    "cons": [
+      "5.5% credit purchase fee",
+      "Extra network hop adds minor latency"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "5.5%",
+      "free",
+      "models"
+    ]
   },
   {
     "slug": "make",
@@ -1743,11 +2275,26 @@
       "overageUsdPerUnit": 0.9,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["No-code AI content pipelines", "Agency & SMB automations", "Replacing expensive Zapier bills"],
-    "pros": ["10x more free ops than Zapier", "Visual branching & HTTP requests on Free", "Just $9/mo for 10k ops"],
-    "cons": ["2 active scenario cap on Free", "Polling burns operations silently"],
+    "bestFor": [
+      "No-code AI content pipelines",
+      "Agency & SMB automations",
+      "Replacing expensive Zapier bills"
+    ],
+    "pros": [
+      "10x more free ops than Zapier",
+      "Visual branching & HTTP requests on Free",
+      "Just $9/mo for 10k ops"
+    ],
+    "cons": [
+      "2 active scenario cap on Free",
+      "Polling burns operations silently"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["1,000", "10,000", "Core"]
+    "auditAnchors": [
+      "1,000",
+      "10,000",
+      "Core"
+    ]
   },
   {
     "slug": "n8n",
@@ -1792,11 +2339,26 @@
       "overageUsdPerUnit": 0,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["99% AI-operated automation pipelines", "High-volume loops & scrapers", "Technical solo founders"],
-    "pros": ["Literally unlimited executions when self-hosted", "Native AI agent & code nodes", "Per-execution billing beats per-step"],
-    "cons": ["Cloud has no free tier", "Self-hosting requires basic Docker/VPS upkeep"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["executions", "Starter", "Community"]
+    "bestFor": [
+      "99% AI-operated automation pipelines",
+      "High-volume loops & scrapers",
+      "Technical solo founders"
+    ],
+    "pros": [
+      "Literally unlimited executions when self-hosted",
+      "Native AI agent & code nodes",
+      "Per-execution billing beats per-step"
+    ],
+    "cons": [
+      "Cloud has no free tier",
+      "Self-hosting requires basic Docker/VPS upkeep"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "executions",
+      "Starter",
+      "Community"
+    ]
   },
   {
     "slug": "zapier",
@@ -1841,11 +2403,23 @@
       "overageUsdPerUnit": 9.5,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Non-technical teams needing obscure enterprise connectors"],
-    "pros": ["7,000+ app connectors", "Easiest UI for beginners"],
-    "cons": ["Free tier is severely crippled (2 steps, 100 tasks)", "Brutal cost cliff at scale"],
-    "lastVerified": "2026-12-18",
-    "auditAnchors": ["100 tasks", "750", "Professional"]
+    "bestFor": [
+      "Non-technical teams needing obscure enterprise connectors"
+    ],
+    "pros": [
+      "7,000+ app connectors",
+      "Easiest UI for beginners"
+    ],
+    "cons": [
+      "Free tier is severely crippled (2 steps, 100 tasks)",
+      "Brutal cost cliff at scale"
+    ],
+    "lastVerified": "2026-12-21",
+    "auditAnchors": [
+      "100 tasks",
+      "750",
+      "Professional"
+    ]
   },
   {
     "slug": "pipedream",
@@ -1885,11 +2459,25 @@
       "overageUsdPerUnit": 2.5,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Developers connecting OAuth APIs quickly", "Scheduled Node/Python cron scripts"],
-    "pros": ["Managed OAuth saves hours", "Real Node/Python code steps", "No VPS to maintain"],
-    "cons": ["Only 3 active workflows on Free", "Basic paid tier jumps to $29/mo+"],
+    "bestFor": [
+      "Developers connecting OAuth APIs quickly",
+      "Scheduled Node/Python cron scripts"
+    ],
+    "pros": [
+      "Managed OAuth saves hours",
+      "Real Node/Python code steps",
+      "No VPS to maintain"
+    ],
+    "cons": [
+      "Only 3 active workflows on Free",
+      "Basic paid tier jumps to $29/mo+"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["credits", "Basic", "workflows"]
+    "auditAnchors": [
+      "credits",
+      "Basic",
+      "workflows"
+    ]
   },
   {
     "slug": "webflow",
@@ -1934,11 +2522,26 @@
       "overageUsdPerUnit": 0.4,
       "forcesPaidForCommercial": true
     },
-    "bestFor": ["Agency client marketing sites", "Designers launching SaaS landing pages without code"],
-    "pros": ["Unrivaled visual design control", "Clean semantic HTML & SEO controls", "Great CMS API"],
-    "cons": ["No custom domain on Free", "CMS item & bandwidth limits get expensive"],
+    "bestFor": [
+      "Agency client marketing sites",
+      "Designers launching SaaS landing pages without code"
+    ],
+    "pros": [
+      "Unrivaled visual design control",
+      "Clean semantic HTML & SEO controls",
+      "Great CMS API"
+    ],
+    "cons": [
+      "No custom domain on Free",
+      "CMS item & bandwidth limits get expensive"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["Starter", "CMS", "$23", "50 CMS"]
+    "auditAnchors": [
+      "Starter",
+      "CMS",
+      "$23",
+      "50 CMS"
+    ]
   },
   {
     "slug": "systeme-io",
@@ -1978,10 +2581,24 @@
       "overageUsdPerUnit": 0.5,
       "forcesPaidForCommercial": false
     },
-    "bestFor": ["Selling digital products & courses at $0", "Solo creator funnels replacing ClickFunnels + Mailchimp"],
-    "pros": ["Custom domain included on Free", "0% transaction fee on sales", "Replaces 4 separate SaaS bills"],
-    "cons": ["Templates look more functional than Webflow", "1 workflow cap on Free"],
+    "bestFor": [
+      "Selling digital products & courses at $0",
+      "Solo creator funnels replacing ClickFunnels + Mailchimp"
+    ],
+    "pros": [
+      "Custom domain included on Free",
+      "0% transaction fee on sales",
+      "Replaces 4 separate SaaS bills"
+    ],
+    "cons": [
+      "Templates look more functional than Webflow",
+      "1 workflow cap on Free"
+    ],
     "lastVerified": "2026-12-18",
-    "auditAnchors": ["2,000", "unlimited emails", "$27"]
+    "auditAnchors": [
+      "2,000",
+      "unlimited emails",
+      "$27"
+    ]
   }
 ]
